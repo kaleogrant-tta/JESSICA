@@ -1,0 +1,71 @@
+{
+  "detected_columns": {
+    "discount_summary:Report": [
+      "Export Date:",
+      "09/15/2025 04:11 PM",
+      "Unnamed: 2",
+      "Unnamed: 3",
+      "Unnamed: 4"
+    ],
+    "alpine_redemptions:Report": [
+      "Export Date:",
+      "09/15/2025 04:10 PM",
+      "Unnamed: 2",
+      "Unnamed: 3",
+      "Unnamed: 4",
+      "Unnamed: 5",
+      "Unnamed: 6",
+      "Unnamed: 7",
+      "Unnamed: 8",
+      "Unnamed: 9",
+      "Unnamed: 10",
+      "Unnamed: 11"
+    ],
+    "customer_retention:Report": [
+      "Export Date:",
+      "09/15/2025 04:10 PM"
+    ],
+    "inventory:csv": [
+      "SKU",
+      "Product",
+      "Available",
+      "Category",
+      "Vendor",
+      "Current price",
+      "Unit price (Inventory)",
+      "Price (Catalog)",
+      "Location price (Catalog)",
+      "Calculated THC (mg)",
+      "Brand",
+      "Master category",
+      "Unit",
+      "Cost"
+    ]
+  },
+  "notes": {
+    "brand_fields_considered": [
+      "Vendor Name",
+      "Brand",
+      "Brand Name",
+      "Vendor"
+    ],
+    "units_fields_considered": [
+      "Units Sold",
+      "Total Inventory Sold",
+      "Quantity",
+      "Qty"
+    ],
+    "revenue_fields_considered": [
+      "Net Sales",
+      "Revenue",
+      "Gross Sales",
+      "Sales"
+    ],
+    "onhand_fields_considered": [
+      "On Hand",
+      "Qty On Hand",
+      "Quantity On Hand",
+      "Quantity"
+    ]
+  }
+}
