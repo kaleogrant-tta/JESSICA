@@ -13,22 +13,37 @@
       "transactions": 34552,
       "revenue_share": 0.06582196093729582,
       "unit_share": 0.06937069775614825,
-      "on_hand_units": 2529.0,
-      "units_received": 35246.0,
+      "on_hand_units": 2676,
+      "units_received": 2804,
       "sell_through_true": 1.030471542870113,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 35.52989957166011,
-      "begin_on_hand_units": 2529.0,
-      "end_on_hand_units": 2529.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 2676,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-04",
+        "2025-05",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        2529.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        2676
       ],
       "monthly_received": [
-        35246.0
+        360.0,
+        60.0,
+        260.0,
+        75.0,
+        30.0,
+        2019.0
       ],
       "performance_score": 90.39,
       "customer_equity_score": 38.55,
@@ -43,22 +58,43 @@
       "transactions": 28537,
       "revenue_share": 0.037164753382540626,
       "unit_share": 0.07140483302900887,
-      "on_hand_units": 3100.0,
-      "units_received": 34213.0,
+      "on_hand_units": 1192,
+      "units_received": 3454,
       "sell_through_true": 1.0927132961155117,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 24.289540245996424,
-      "begin_on_hand_units": 3100.0,
-      "end_on_hand_units": 3100.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1192,
       "months": [
+        "2024-05",
+        "2025-01",
+        "2025-02",
+        "2025-04",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        3100.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1192
       ],
       "monthly_received": [
-        34213.0
+        216.0,
+        346.0,
+        100.0,
+        160.0,
+        150.0,
+        492.0,
+        15.0,
+        1975.0
       ],
       "performance_score": 71.39,
       "customer_equity_score": 37.43,
@@ -73,22 +109,49 @@
       "transactions": 9668,
       "revenue_share": 0.0692803640584083,
       "unit_share": 0.01861663521556104,
-      "on_hand_units": 919.0,
-      "units_received": 9081.0,
+      "on_hand_units": 513,
+      "units_received": 3721,
       "sell_through_true": 1.0733399405351833,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 133.65028030616466,
-      "begin_on_hand_units": 919.0,
-      "end_on_hand_units": 919.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 513,
       "months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        919.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21,
+        513
       ],
       "monthly_received": [
-        9081.0
+        30.0,
+        1204.0,
+        151.0,
+        257.0,
+        187.0,
+        769.0,
+        200.0,
+        173.0,
+        40.0,
+        710.0
       ],
       "performance_score": 72.13,
       "customer_equity_score": 48.37,
@@ -103,22 +166,31 @@
       "transactions": 21826,
       "revenue_share": 0.043236204985020246,
       "unit_share": 0.04584348809314621,
-      "on_hand_units": 1479.0,
-      "units_received": 22018.0,
+      "on_hand_units": 1010,
+      "units_received": 1854,
       "sell_through_true": 1.090108093378145,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 36.946199486850546,
-      "begin_on_hand_units": 1479.0,
-      "end_on_hand_units": 1479.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1010,
       "months": [
+        "2025-01",
+        "2025-03",
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        1479.0
+        0,
+        0,
+        0,
+        1010
       ],
       "monthly_received": [
-        22018.0
+        260.0,
+        60.0,
+        24.0,
+        1510.0
       ],
       "performance_score": 65.0,
       "customer_equity_score": 38.69,
@@ -133,22 +205,46 @@
       "transactions": 16539,
       "revenue_share": 0.05036350032359633,
       "unit_share": 0.03259009404771909,
-      "on_hand_units": 1235.0,
-      "units_received": 17203.0,
+      "on_hand_units": 492,
+      "units_received": 7452,
       "sell_through_true": 0.9918618845550194,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 56.794072797629845,
-      "begin_on_hand_units": 1235.0,
-      "end_on_hand_units": 1235.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 492,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        1235.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        10,
+        492
       ],
       "monthly_received": [
-        17203.0
+        635.0,
+        390.0,
+        530.0,
+        185.0,
+        1209.0,
+        923.0,
+        1066.0,
+        910.0,
+        1604.0
       ],
       "performance_score": 63.26,
       "customer_equity_score": 40.68,
@@ -163,22 +259,49 @@
       "transactions": 18003,
       "revenue_share": 0.04825463954703068,
       "unit_share": 0.036360406750655126,
-      "on_hand_units": 1221.0,
-      "units_received": 18334.0,
+      "on_hand_units": 304,
+      "units_received": 10644,
       "sell_through_true": 1.0383440602159921,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 49.99085319113481,
-      "begin_on_hand_units": 1221.0,
-      "end_on_hand_units": 1221.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 304,
       "months": [
+        "2024-08",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        1221.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        135,
+        304
       ],
       "monthly_received": [
-        18334.0
+        150.0,
+        2585.0,
+        410.0,
+        377.0,
+        499.0,
+        1200.0,
+        951.0,
+        1228.0,
+        1257.0,
+        1987.0
       ],
       "performance_score": 63.95,
       "customer_equity_score": 40.0,
@@ -193,22 +316,25 @@
       "transactions": 20513,
       "revenue_share": 0.035365387360076946,
       "unit_share": 0.04388002230863849,
-      "on_hand_units": 1391.0,
-      "units_received": 20801.0,
+      "on_hand_units": 1428,
+      "units_received": 1150,
       "sell_through_true": 1.1044661314359887,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 32.154783795641784,
-      "begin_on_hand_units": 1391.0,
-      "end_on_hand_units": 1391.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1428,
       "months": [
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        1391.0
+        0,
+        1428
       ],
       "monthly_received": [
-        20801.0
+        50.0,
+        1100.0
       ],
       "performance_score": 58.69,
       "customer_equity_score": 38.22,
@@ -223,22 +349,40 @@
       "transactions": 20924,
       "revenue_share": 0.019512824681333186,
       "unit_share": 0.04520746269797007,
-      "on_hand_units": 1262.0,
-      "units_received": 21425.0,
+      "on_hand_units": 361,
+      "units_received": 2549,
       "sell_through_true": 1.104737456242707,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 17.392891416555152,
-      "begin_on_hand_units": 1262.0,
-      "end_on_hand_units": 1262.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 361,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        1262.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        43,
+        361
       ],
       "monthly_received": [
-        21425.0
+        24.0,
+        250.0,
+        1.0,
+        582.0,
+        270.0,
+        260.0,
+        1162.0
       ],
       "performance_score": 47.81,
       "customer_equity_score": 36.74,
@@ -253,22 +397,46 @@
       "transactions": 18528,
       "revenue_share": 0.03238679491100913,
       "unit_share": 0.037384159338686385,
-      "on_hand_units": 747.0,
-      "units_received": 19031.0,
+      "on_hand_units": 1048,
+      "units_received": 5793,
       "sell_through_true": 1.0284798486679627,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 32.60136496113989,
-      "begin_on_hand_units": 747.0,
-      "end_on_hand_units": 747.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1048,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        747.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1048
       ],
       "monthly_received": [
-        19031.0
+        640.0,
+        128.0,
+        384.0,
+        320.0,
+        460.0,
+        512.0,
+        128.0,
+        336.0,
+        2885.0
       ],
       "performance_score": 52.79,
       "customer_equity_score": 38.26,
@@ -283,22 +451,43 @@
       "transactions": 9178,
       "revenue_share": 0.0320817182092533,
       "unit_share": 0.0179519600278094,
-      "on_hand_units": 922.0,
-      "units_received": 8931.0,
+      "on_hand_units": 660,
+      "units_received": 1277,
       "sell_through_true": 1.0524017467248907,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 65.19374373501853,
-      "begin_on_hand_units": 922.0,
-      "end_on_hand_units": 922.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 660,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        922.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        660
       ],
       "monthly_received": [
-        8931.0
+        24.0,
+        120.0,
+        38.0,
+        122.0,
+        84.0,
+        130.0,
+        113.0,
+        646.0
       ],
       "performance_score": 44.73,
       "customer_equity_score": 41.52,
@@ -313,22 +502,49 @@
       "transactions": 13952,
       "revenue_share": 0.02953589436200067,
       "unit_share": 0.027710079379025296,
-      "on_hand_units": 788.0,
-      "units_received": 14108.0,
+      "on_hand_units": 131,
+      "units_received": 2072,
       "sell_through_true": 1.0283527076835839,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 39.48298810206422,
-      "begin_on_hand_units": 788.0,
-      "end_on_hand_units": 788.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 131,
       "months": [
+        "2024-05",
+        "2024-08",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        788.0
+        0,
+        95,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        131
       ],
       "monthly_received": [
-        14108.0
+        288.0,
+        160.0,
+        100.0,
+        217.0,
+        196.0,
+        50.0,
+        384.0,
+        185.0,
+        196.0,
+        296.0
       ],
       "performance_score": 46.67,
       "customer_equity_score": 38.95,
@@ -343,22 +559,31 @@
       "transactions": 12034,
       "revenue_share": 0.029485888336265184,
       "unit_share": 0.024470742831821896,
-      "on_hand_units": 733.0,
-      "units_received": 11727.0,
+      "on_hand_units": 308,
+      "units_received": 750,
       "sell_through_true": 1.0925215315084846,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 45.69835466179159,
-      "begin_on_hand_units": 733.0,
-      "end_on_hand_units": 733.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 308,
       "months": [
+        "2025-01",
+        "2025-03",
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        733.0
+        0,
+        0,
+        0,
+        308
       ],
       "monthly_received": [
-        11727.0
+        20.0,
+        100.0,
+        170.0,
+        460.0
       ],
       "performance_score": 46.13,
       "customer_equity_score": 39.57,
@@ -373,22 +598,37 @@
       "transactions": 12475,
       "revenue_share": 0.016241721779640103,
       "unit_share": 0.030162501623488245,
-      "on_hand_units": 1119.0,
-      "units_received": 15222.0,
+      "on_hand_units": 900,
+      "units_received": 1385,
       "sell_through_true": 1.0374458021284982,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 24.282190781563127,
-      "begin_on_hand_units": 1119.0,
-      "end_on_hand_units": 1119.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 900,
       "months": [
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        1119.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        900
       ],
       "monthly_received": [
-        15222.0
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        50.0,
+        1215.0
       ],
       "performance_score": 38.23,
       "customer_equity_score": 37.43,
@@ -403,22 +643,34 @@
       "transactions": 10048,
       "revenue_share": 0.015300577974379842,
       "unit_share": 0.02224751892796296,
-      "on_hand_units": 1124.0,
-      "units_received": 11358.0,
+      "on_hand_units": 1040,
+      "units_received": 962,
       "sell_through_true": 1.025532664201444,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 28.40040704617834,
-      "begin_on_hand_units": 1124.0,
-      "end_on_hand_units": 1124.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1040,
       "months": [
+        "2025-02",
+        "2025-03",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        1124.0
+        0,
+        20,
+        0,
+        20,
+        1040
       ],
       "monthly_received": [
-        11358.0
+        62.0,
+        20.0,
+        20.0,
+        100.0,
+        760.0
       ],
       "performance_score": 34.06,
       "customer_equity_score": 37.84,
@@ -433,22 +685,43 @@
       "transactions": 2000,
       "revenue_share": 0.014501363564567117,
       "unit_share": 0.003825702301915334,
-      "on_hand_units": 698.0,
-      "units_received": 1838.0,
+      "on_hand_units": 61,
+      "units_received": 774,
       "sell_through_true": 1.089771490750816,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 135.23067,
-      "begin_on_hand_units": 698.0,
-      "end_on_hand_units": 698.0,
+      "begin_on_hand_units": 19,
+      "end_on_hand_units": 61,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        698.0
+        19,
+        0,
+        0,
+        0,
+        34,
+        0,
+        0,
+        61
       ],
       "monthly_received": [
-        1838.0
+        516.0,
+        24.0,
+        24.0,
+        12.0,
+        36.0,
+        12.0,
+        18.0,
+        132.0
       ],
       "performance_score": 26.6,
       "customer_equity_score": 48.52,
@@ -463,22 +736,34 @@
       "transactions": 8729,
       "revenue_share": 0.013945650860450463,
       "unit_share": 0.01816396849286811,
-      "on_hand_units": 784.0,
-      "units_received": 9324.0,
+      "on_hand_units": 832,
+      "units_received": 1516,
       "sell_through_true": 1.0199485199485199,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 29.796870202772368,
-      "begin_on_hand_units": 784.0,
-      "end_on_hand_units": 784.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 832,
       "months": [
+        "2025-02",
+        "2025-04",
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        784.0
+        0,
+        0,
+        0,
+        0,
+        832
       ],
       "monthly_received": [
-        9324.0
+        64.0,
+        20.0,
+        68.0,
+        420.0,
+        944.0
       ],
       "performance_score": 31.3,
       "customer_equity_score": 37.98,
@@ -493,22 +778,40 @@
       "transactions": 6562,
       "revenue_share": 0.016734309416176037,
       "unit_share": 0.013264853962457312,
-      "on_hand_units": 630.0,
-      "units_received": 6206.0,
+      "on_hand_units": 139,
+      "units_received": 893,
       "sell_through_true": 1.1190783113116338,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 47.56285583663517,
-      "begin_on_hand_units": 630.0,
-      "end_on_hand_units": 630.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 139,
       "months": [
+        "2025-01",
+        "2025-03",
+        "2025-04",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        630.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        139
       ],
       "monthly_received": [
-        6206.0
+        48.0,
+        48.0,
+        24.0,
+        48.0,
+        48.0,
+        390.0,
+        287.0
       ],
       "performance_score": 32.57,
       "customer_equity_score": 39.76,
@@ -523,22 +826,37 @@
       "transactions": 4569,
       "revenue_share": 0.016728635114236844,
       "unit_share": 0.00914501379010016,
-      "on_hand_units": 609.0,
-      "units_received": 4895.0,
+      "on_hand_units": 158,
+      "units_received": 725,
       "sell_through_true": 0.9781409601634321,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 68.28663383672576,
-      "begin_on_hand_units": 609.0,
-      "end_on_hand_units": 609.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 158,
       "months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        609.0
+        0,
+        0,
+        0,
+        5,
+        0,
+        158
       ],
       "monthly_received": [
-        4895.0
+        24.0,
+        120.0,
+        35.0,
+        88.0,
+        58.0,
+        400.0
       ],
       "performance_score": 28.96,
       "customer_equity_score": 41.83,
@@ -583,22 +901,43 @@
       "transactions": 6855,
       "revenue_share": 0.013242181113926336,
       "unit_share": 0.014317256343064076,
-      "on_hand_units": 616.0,
-      "units_received": 6977.0,
+      "on_hand_units": 344,
+      "units_received": 2818,
       "sell_through_true": 1.0743872724666763,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 36.02868563092633,
-      "begin_on_hand_units": 616.0,
-      "end_on_hand_units": 616.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 344,
       "months": [
+        "2025-01",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        616.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        344
       ],
       "monthly_received": [
-        6977.0
+        190.0,
+        300.0,
+        70.0,
+        180.0,
+        1120.0,
+        96.0,
+        130.0,
+        732.0
       ],
       "performance_score": 29.9,
       "customer_equity_score": 38.6,
@@ -613,22 +952,49 @@
       "transactions": 6490,
       "revenue_share": 0.01456458728768566,
       "unit_share": 0.013094865193176002,
-      "on_hand_units": 602.0,
-      "units_received": 7019.0,
+      "on_hand_units": 541,
+      "units_received": 2745,
       "sell_through_true": 0.9767773187063684,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 41.855240369799695,
-      "begin_on_hand_units": 602.0,
-      "end_on_hand_units": 602.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 541,
       "months": [
+        "2024-08",
+        "2024-11",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        602.0
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        541
       ],
       "monthly_received": [
-        7019.0
+        100.0,
+        10.0,
+        460.0,
+        120.0,
+        330.0,
+        100.0,
+        23.0,
+        465.0,
+        322.0,
+        815.0
       ],
       "performance_score": 29.04,
       "customer_equity_score": 39.19,
@@ -643,22 +1009,34 @@
       "transactions": 5432,
       "revenue_share": 0.009043539756279138,
       "unit_share": 0.012294580987233652,
-      "on_hand_units": 575.0,
-      "units_received": 5176.0,
+      "on_hand_units": 264,
+      "units_received": 992,
       "sell_through_true": 1.2436244204018547,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 31.050960972017673,
-      "begin_on_hand_units": 575.0,
-      "end_on_hand_units": 575.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 264,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        575.0
+        0,
+        0,
+        0,
+        0,
+        264
       ],
       "monthly_received": [
-        5176.0
+        200.0,
+        200.0,
+        110.0,
+        80.0,
+        402.0
       ],
       "performance_score": 28.27,
       "customer_equity_score": 38.11,
@@ -673,22 +1051,37 @@
       "transactions": 16007,
       "revenue_share": 0.004924198148873491,
       "unit_share": 0.03223292663361117,
-      "on_hand_units": 274.0,
-      "units_received": 7259.0,
+      "on_hand_units": 4565,
+      "units_received": 14613,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 5.737489848191416,
-      "begin_on_hand_units": 274.0,
-      "end_on_hand_units": 274.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 4565,
       "months": [
+        "2025-02",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        274.0
+        0,
+        728,
+        0,
+        0,
+        0,
+        4565
       ],
       "monthly_received": [
-        7259.0
+        0.0,
+        960.0,
+        198.0,
+        35.0,
+        25.0,
+        13395.0
       ],
       "performance_score": 37.1,
       "customer_equity_score": 35.57,
@@ -703,22 +1096,28 @@
       "transactions": 7320,
       "revenue_share": 0.011456927122742964,
       "unit_share": 0.015266519470399035,
-      "on_hand_units": 438.0,
-      "units_received": 7319.0,
+      "on_hand_units": 473,
+      "units_received": 900,
       "sell_through_true": 1.0920890832080885,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 29.191299180327867,
-      "begin_on_hand_units": 438.0,
-      "end_on_hand_units": 438.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 473,
       "months": [
+        "2025-01",
+        "2025-02",
         "2025-09"
       ],
       "monthly_on_hand": [
-        438.0
+        0,
+        0,
+        473
       ],
       "monthly_received": [
-        7319.0
+        140.0,
+        140.0,
+        620.0
       ],
       "performance_score": 29.24,
       "customer_equity_score": 37.92,
@@ -733,22 +1132,40 @@
       "transactions": 2733,
       "revenue_share": 0.011348468763188459,
       "unit_share": 0.00539571093505283,
-      "on_hand_units": 459.0,
-      "units_received": 2648.0,
+      "on_hand_units": 62,
+      "units_received": 872,
       "sell_through_true": 1.0668429003021147,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 77.44510793999268,
-      "begin_on_hand_units": 459.0,
-      "end_on_hand_units": 459.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 62,
       "months": [
+        "2025-01",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        459.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        62
       ],
       "monthly_received": [
-        2648.0
+        190.0,
+        40.0,
+        100.0,
+        64.0,
+        30.0,
+        30.0,
+        418.0
       ],
       "performance_score": 24.68,
       "customer_equity_score": 42.74,
@@ -763,22 +1180,43 @@
       "transactions": 11236,
       "revenue_share": 0.007538359185898169,
       "unit_share": 0.024285474173166986,
-      "on_hand_units": 443.0,
-      "units_received": 12081.0,
+      "on_hand_units": 241,
+      "units_received": 1494,
       "sell_through_true": 1.0524790994123003,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 12.513000177999288,
-      "begin_on_hand_units": 443.0,
-      "end_on_hand_units": 443.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 241,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        443.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        241
       ],
       "monthly_received": [
-        12081.0
+        96.0,
+        64.0,
+        50.0,
+        14.0,
+        42.0,
+        2.0,
+        450.0,
+        776.0
       ],
       "performance_score": 29.68,
       "customer_equity_score": 36.25,
@@ -793,22 +1231,40 @@
       "transactions": 2672,
       "revenue_share": 0.007940624996697518,
       "unit_share": 0.005642099151202146,
-      "on_hand_units": 576.0,
-      "units_received": 2693.0,
+      "on_hand_units": 244,
+      "units_received": 1029,
       "sell_through_true": 1.0969179353880432,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 55.42613398203593,
-      "begin_on_hand_units": 576.0,
-      "end_on_hand_units": 576.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 244,
       "months": [
+        "2025-02",
+        "2025-03",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        576.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        244
       ],
       "monthly_received": [
-        2693.0
+        140.0,
+        119.0,
+        160.0,
+        50.0,
+        30.0,
+        140.0,
+        390.0
       ],
       "performance_score": 22.73,
       "customer_equity_score": 40.54,
@@ -853,22 +1309,37 @@
       "transactions": 3544,
       "revenue_share": 0.006820616020501962,
       "unit_share": 0.007124248420441436,
-      "on_hand_units": 542.0,
-      "units_received": 3206.0,
+      "on_hand_units": 3,
+      "units_received": 1016,
       "sell_through_true": 1.1634435433562071,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 35.89436230248307,
-      "begin_on_hand_units": 542.0,
-      "end_on_hand_units": 542.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 3,
       "months": [
+        "2025-01",
+        "2025-03",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        542.0
+        0,
+        0,
+        0,
+        0,
+        32,
+        3
       ],
       "monthly_received": [
-        3206.0
+        455.0,
+        40.0,
+        35.0,
+        211.0,
+        122.0,
+        153.0
       ],
       "performance_score": 23.43,
       "customer_equity_score": 38.59,
@@ -883,22 +1354,43 @@
       "transactions": 5052,
       "revenue_share": 0.009496804046077644,
       "unit_share": 0.010250895783514527,
-      "on_hand_units": 431.0,
-      "units_received": 5155.0,
+      "on_hand_units": 98,
+      "units_received": 610,
       "sell_through_true": 1.0411251212415131,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 35.05988519398258,
-      "begin_on_hand_units": 431.0,
-      "end_on_hand_units": 431.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 98,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        431.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        37,
+        98
       ],
       "monthly_received": [
-        5155.0
+        125.0,
+        0.0,
+        50.0,
+        30.0,
+        100.0,
+        20.0,
+        60.0,
+        225.0
       ],
       "performance_score": 25.04,
       "customer_equity_score": 38.51,
@@ -913,22 +1405,40 @@
       "transactions": 3973,
       "revenue_share": 0.009586507666188612,
       "unit_share": 0.007922622640212085,
-      "on_hand_units": 399.0,
-      "units_received": 3902.0,
+      "on_hand_units": 379,
+      "units_received": 1165,
       "sell_through_true": 1.063044592516658,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 45.0026629750818,
-      "begin_on_hand_units": 399.0,
-      "end_on_hand_units": 399.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 379,
       "months": [
+        "2025-01",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        399.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        379
       ],
       "monthly_received": [
-        3902.0
+        60.0,
+        80.0,
+        266.0,
+        180.0,
+        50.0,
+        20.0,
+        509.0
       ],
       "performance_score": 24.42,
       "customer_equity_score": 39.5,
@@ -943,22 +1453,52 @@
       "transactions": 5781,
       "revenue_share": 0.008805289313286686,
       "unit_share": 0.011840004278369025,
-      "on_hand_units": 362.0,
-      "units_received": 5652.0,
+      "on_hand_units": 208,
+      "units_received": 3214,
       "sell_through_true": 1.0967799009200283,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 28.407761632935475,
-      "begin_on_hand_units": 362.0,
-      "end_on_hand_units": 362.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 208,
       "months": [
+        "2024-09",
+        "2024-11",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        362.0
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        208
       ],
       "monthly_received": [
-        5652.0
+        75.0,
+        50.0,
+        550.0,
+        125.0,
+        224.0,
+        100.0,
+        485.0,
+        475.0,
+        250.0,
+        205.0,
+        675.0
       ],
       "performance_score": 25.95,
       "customer_equity_score": 37.84,
@@ -973,22 +1513,34 @@
       "transactions": 3251,
       "revenue_share": 0.010531687769757313,
       "unit_share": 0.006442383357144494,
-      "on_hand_units": 352.0,
-      "units_received": 3412.0,
+      "on_hand_units": 202,
+      "units_received": 652,
       "sell_through_true": 0.988569753810082,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 60.419532451553366,
-      "begin_on_hand_units": 352.0,
-      "end_on_hand_units": 352.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 202,
       "months": [
+        "2025-01",
+        "2025-03",
+        "2025-04",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        352.0
+        0,
+        0,
+        0,
+        0,
+        202
       ],
       "monthly_received": [
-        3412.0
+        160.0,
+        30.0,
+        20.0,
+        60.0,
+        382.0
       ],
       "performance_score": 23.49,
       "customer_equity_score": 41.04,
@@ -1003,22 +1555,22 @@
       "transactions": 1,
       "revenue_share": 1.608514203682543e-05,
       "unit_share": 1.909986171700117e-06,
-      "on_hand_units": 1.0,
-      "units_received": 0.0,
+      "on_hand_units": 0,
+      "units_received": 1,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 300.0,
-      "begin_on_hand_units": 1.0,
-      "end_on_hand_units": 1.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01"
       ],
       "monthly_on_hand": [
-        1.0
+        0
       ],
       "monthly_received": [
-        0.0
+        1.0
       ],
       "performance_score": 13.13,
       "customer_equity_score": 65.0,
@@ -1033,22 +1585,46 @@
       "transactions": 4360,
       "revenue_share": 0.011741080807908706,
       "unit_share": 0.008520448311954221,
-      "on_hand_units": 302.0,
-      "units_received": 4761.0,
+      "on_hand_units": 677,
+      "units_received": 2345,
       "sell_through_true": 0.9369880277252678,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 50.224768348623854,
-      "begin_on_hand_units": 302.0,
-      "end_on_hand_units": 302.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 677,
       "months": [
+        "2024-12",
+        "2025-01",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        302.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        677
       ],
       "monthly_received": [
-        4761.0
+        40.0,
+        25.0,
+        50.0,
+        200.0,
+        120.0,
+        140.0,
+        155.0,
+        435.0,
+        1180.0
       ],
       "performance_score": 24.55,
       "customer_equity_score": 40.02,
@@ -1063,22 +1639,37 @@
       "transactions": 2730,
       "revenue_share": 0.012519563078150168,
       "unit_share": 0.005292571681781024,
-      "on_hand_units": 195.0,
-      "units_received": 2859.0,
+      "on_hand_units": 518,
+      "units_received": 886,
       "sell_through_true": 0.969220006995453,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 85.53086813186813,
-      "begin_on_hand_units": 195.0,
-      "end_on_hand_units": 195.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 518,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-05",
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        195.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        518
       ],
       "monthly_received": [
-        2859.0
+        110.0,
+        30.0,
+        10.0,
+        18.0,
+        95.0,
+        623.0
       ],
       "performance_score": 24.18,
       "customer_equity_score": 43.55,
@@ -1093,22 +1684,22 @@
       "transactions": 4885,
       "revenue_share": 0.008510570370659755,
       "unit_share": 0.010222245990939025,
-      "on_hand_units": 336.0,
-      "units_received": 5015.0,
+      "on_hand_units": 393,
+      "units_received": 640,
       "sell_through_true": 1.067198404785643,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 32.49304810644831,
-      "begin_on_hand_units": 336.0,
-      "end_on_hand_units": 336.0,
+      "begin_on_hand_units": 393,
+      "end_on_hand_units": 393,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        336.0
+        393
       ],
       "monthly_received": [
-        5015.0
+        640.0
       ],
       "performance_score": 24.67,
       "customer_equity_score": 38.25,
@@ -1123,22 +1714,46 @@
       "transactions": 2781,
       "revenue_share": 0.011119787371193714,
       "unit_share": 0.005441550603173633,
-      "on_hand_units": 213.0,
-      "units_received": 2801.0,
+      "on_hand_units": 65,
+      "units_received": 1623,
       "sell_through_true": 1.0171367368796858,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 74.5747572815534,
-      "begin_on_hand_units": 213.0,
-      "end_on_hand_units": 213.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 65,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        213.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        65
       ],
       "monthly_received": [
-        2801.0
+        190.0,
+        19.0,
+        30.0,
+        120.0,
+        465.0,
+        135.0,
+        45.0,
+        210.0,
+        409.0
       ],
       "performance_score": 23.87,
       "customer_equity_score": 42.46,
@@ -1153,22 +1768,31 @@
       "transactions": 3029,
       "revenue_share": 0.010360027670111713,
       "unit_share": 0.006392723716680291,
-      "on_hand_units": 193.0,
-      "units_received": 3056.0,
+      "on_hand_units": 270,
+      "units_received": 854,
       "sell_through_true": 1.0952225130890052,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 63.7907923407065,
-      "begin_on_hand_units": 193.0,
-      "end_on_hand_units": 193.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 270,
       "months": [
+        "2025-01",
+        "2025-03",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        193.0
+        0,
+        0,
+        0,
+        270
       ],
       "monthly_received": [
-        3056.0
+        162.0,
+        60.0,
+        75.0,
+        557.0
       ],
       "performance_score": 24.77,
       "customer_equity_score": 41.38,
@@ -1183,22 +1807,49 @@
       "transactions": 4119,
       "revenue_share": 0.012041865993769125,
       "unit_share": 0.008159460925502899,
-      "on_hand_units": 203.0,
-      "units_received": 4445.0,
+      "on_hand_units": 68,
+      "units_received": 2264,
       "sell_through_true": 0.9610798650168729,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 54.52533624666181,
-      "begin_on_hand_units": 203.0,
-      "end_on_hand_units": 203.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 68,
       "months": [
+        "2024-08",
+        "2024-09",
+        "2025-01",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        203.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        68
       ],
       "monthly_received": [
-        4445.0
+        200.0,
+        150.0,
+        200.0,
+        200.0,
+        330.0,
+        200.0,
+        2.0,
+        452.0,
+        2.0,
+        528.0
       ],
       "performance_score": 24.93,
       "customer_equity_score": 40.45,
@@ -1213,22 +1864,25 @@
       "transactions": 3161,
       "revenue_share": 0.005952638164653208,
       "unit_share": 0.0068644903010902205,
-      "on_hand_units": 322.0,
-      "units_received": 3033.0,
+      "on_hand_units": 96,
+      "units_received": 340,
       "sell_through_true": 1.184965380811078,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 35.122170199304016,
-      "begin_on_hand_units": 322.0,
-      "end_on_hand_units": 322.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 96,
       "months": [
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        322.0
+        0,
+        96
       ],
       "monthly_received": [
-        3033.0
+        20.0,
+        320.0
       ],
       "performance_score": 22.98,
       "customer_equity_score": 38.51,
@@ -1243,22 +1897,31 @@
       "transactions": 2622,
       "revenue_share": 0.0088506344010313,
       "unit_share": 0.005137862801873314,
-      "on_hand_units": 185.0,
-      "units_received": 2336.0,
+      "on_hand_units": 1,
+      "units_received": 335,
       "sell_through_true": 1.1515410958904109,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 62.956136536994656,
-      "begin_on_hand_units": 185.0,
-      "end_on_hand_units": 185.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1,
       "months": [
+        "2025-03",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        185.0
+        0,
+        45,
+        0,
+        1
       ],
       "monthly_received": [
-        2336.0
+        75.0,
+        50.0,
+        190.0,
+        20.0
       ],
       "performance_score": 23.9,
       "customer_equity_score": 41.3,
@@ -1273,22 +1936,28 @@
       "transactions": 4435,
       "revenue_share": 0.006767040165577105,
       "unit_share": 0.009269162891260667,
-      "on_hand_units": 323.0,
-      "units_received": 4651.0,
+      "on_hand_units": 252,
+      "units_received": 700,
       "sell_through_true": 1.0434315201032036,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 28.457810597519728,
-      "begin_on_hand_units": 323.0,
-      "end_on_hand_units": 323.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 252,
       "months": [
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        323.0
+        0,
+        0,
+        252
       ],
       "monthly_received": [
-        4651.0
+        80.0,
+        80.0,
+        540.0
       ],
       "performance_score": 22.69,
       "customer_equity_score": 37.85,
@@ -1303,22 +1972,34 @@
       "transactions": 3478,
       "revenue_share": 0.00468423571059692,
       "unit_share": 0.007647584631487268,
-      "on_hand_units": 375.0,
-      "units_received": 3729.0,
+      "on_hand_units": 173,
+      "units_received": 370,
       "sell_through_true": 1.0737463126843658,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 25.119183438757908,
-      "begin_on_hand_units": 375.0,
-      "end_on_hand_units": 375.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 173,
       "months": [
+        "2024-08",
+        "2025-03",
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        375.0
+        0,
+        0,
+        0,
+        0,
+        173
       ],
       "monthly_received": [
-        3729.0
+        15.0,
+        10.0,
+        75.0,
+        30.0,
+        240.0
       ],
       "performance_score": 20.91,
       "customer_equity_score": 37.51,
@@ -1333,22 +2014,37 @@
       "transactions": 3156,
       "revenue_share": 0.005239463179595461,
       "unit_share": 0.006295314421923585,
-      "on_hand_units": 341.0,
-      "units_received": 3050.0,
+      "on_hand_units": 8,
+      "units_received": 1815,
       "sell_through_true": 1.080655737704918,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 30.963222433460075,
-      "begin_on_hand_units": 341.0,
-      "end_on_hand_units": 341.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 8,
       "months": [
-        "2025-09"
+        "2025-01",
+        "2025-03",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08"
       ],
       "monthly_on_hand": [
-        341.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
       ],
       "monthly_received": [
-        3050.0
+        498.0,
+        214.0,
+        378.0,
+        382.0,
+        128.0,
+        215.0
       ],
       "performance_score": 20.84,
       "customer_equity_score": 38.1,
@@ -1363,22 +2059,31 @@
       "transactions": 2550,
       "revenue_share": 0.0069846051159102,
       "unit_share": 0.004931584295329702,
-      "on_hand_units": 328.0,
-      "units_received": 2761.0,
+      "on_hand_units": 0,
+      "units_received": 770,
       "sell_through_true": 0.9351684172401303,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 51.08554509803921,
-      "begin_on_hand_units": 328.0,
-      "end_on_hand_units": 328.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2024-12",
+        "2025-01",
+        "2025-03",
+        "2025-07"
       ],
       "monthly_on_hand": [
-        328.0
+        0,
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        2761.0
+        390.0,
+        80.0,
+        10.0,
+        290.0
       ],
       "performance_score": 19.58,
       "customer_equity_score": 40.11,
@@ -1393,22 +2098,43 @@
       "transactions": 2208,
       "revenue_share": 0.005000674956687578,
       "unit_share": 0.004419708001314071,
-      "on_hand_units": 206.0,
-      "units_received": 1804.0,
+      "on_hand_units": 41,
+      "units_received": 744,
       "sell_through_true": 1.2827050997782705,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 42.240194746376815,
-      "begin_on_hand_units": 206.0,
-      "end_on_hand_units": 206.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 41,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        206.0
+        0,
+        0,
+        53,
+        0,
+        0,
+        0,
+        0,
+        41
       ],
       "monthly_received": [
-        1804.0
+        137.0,
+        80.0,
+        100.0,
+        20.0,
+        20.0,
+        181.0,
+        60.0,
+        146.0
       ],
       "performance_score": 22.57,
       "customer_equity_score": 39.22,
@@ -1423,22 +2149,40 @@
       "transactions": 2805,
       "revenue_share": 0.010222757067969445,
       "unit_share": 0.00572804852892865,
-      "on_hand_units": 136.0,
-      "units_received": 3199.0,
+      "on_hand_units": 364,
+      "units_received": 1747,
       "sell_through_true": 0.9374804626445764,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 67.97223172905525,
-      "begin_on_hand_units": 136.0,
-      "end_on_hand_units": 136.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 364,
       "months": [
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        136.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        364
       ],
       "monthly_received": [
-        3199.0
+        40.0,
+        80.0,
+        88.0,
+        479.0,
+        120.0,
+        60.0,
+        880.0
       ],
       "performance_score": 22.28,
       "customer_equity_score": 41.8,
@@ -1453,22 +2197,31 @@
       "transactions": 1851,
       "revenue_share": 0.006674569364864403,
       "unit_share": 0.003661443491149124,
-      "on_hand_units": 142.0,
-      "units_received": 1621.0,
+      "on_hand_units": 122,
+      "units_received": 366,
       "sell_through_true": 1.1826033312769895,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 67.25323608860076,
-      "begin_on_hand_units": 142.0,
-      "end_on_hand_units": 142.0,
+      "begin_on_hand_units": 48,
+      "end_on_hand_units": 122,
       "months": [
+        "2024-03",
+        "2025-05",
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        142.0
+        48,
+        0,
+        0,
+        122
       ],
       "monthly_received": [
-        1621.0
+        50.0,
+        50.0,
+        51.0,
+        215.0
       ],
       "performance_score": 22.12,
       "customer_equity_score": 41.73,
@@ -1483,22 +2236,25 @@
       "transactions": 813,
       "revenue_share": 0.0040302149077224,
       "unit_share": 0.0016712379002376022,
-      "on_hand_units": 203.0,
-      "units_received": 786.0,
+      "on_hand_units": 9,
+      "units_received": 60,
       "sell_through_true": 1.11323155216285,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 92.45576875768757,
-      "begin_on_hand_units": 203.0,
-      "end_on_hand_units": 203.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 9,
       "months": [
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        203.0
+        0,
+        9
       ],
       "monthly_received": [
-        786.0
+        24.0,
+        36.0
       ],
       "performance_score": 18.45,
       "customer_equity_score": 44.25,
@@ -1513,22 +2269,28 @@
       "transactions": 3810,
       "revenue_share": 0.005919804100384838,
       "unit_share": 0.007962732349817788,
-      "on_hand_units": 263.0,
-      "units_received": 4053.0,
+      "on_hand_units": 318,
+      "units_received": 657,
       "sell_through_true": 1.0286207747347644,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 28.978687664041995,
-      "begin_on_hand_units": 263.0,
-      "end_on_hand_units": 263.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 318,
       "months": [
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        263.0
+        0,
+        0,
+        318
       ],
       "monthly_received": [
-        4053.0
+        100.0,
+        100.0,
+        457.0
       ],
       "performance_score": 21.33,
       "customer_equity_score": 37.9,
@@ -1543,22 +2305,46 @@
       "transactions": 1322,
       "revenue_share": 0.0027780305662104413,
       "unit_share": 0.0026663406956933633,
-      "on_hand_units": 203.0,
-      "units_received": 988.0,
+      "on_hand_units": 177,
+      "units_received": 402,
       "sell_through_true": 1.4129554655870444,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 39.19240544629349,
-      "begin_on_hand_units": 203.0,
-      "end_on_hand_units": 203.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 177,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        203.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        177
       ],
       "monthly_received": [
-        988.0
+        36.0,
+        36.0,
+        50.0,
+        40.0,
+        10.0,
+        20.0,
+        20.0,
+        70.0,
+        120.0
       ],
       "performance_score": 21.96,
       "customer_equity_score": 38.92,
@@ -1573,22 +2359,40 @@
       "transactions": 1547,
       "revenue_share": 0.005930704464971794,
       "unit_share": 0.00310372752901269,
-      "on_hand_units": 139.0,
-      "units_received": 1400.0,
+      "on_hand_units": 25,
+      "units_received": 746,
       "sell_through_true": 1.1607142857142858,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 71.50103425985779,
-      "begin_on_hand_units": 139.0,
-      "end_on_hand_units": 139.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 25,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        139.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        25
       ],
       "monthly_received": [
-        1400.0
+        25.0,
+        10.0,
+        10.0,
+        410.0,
+        51.0,
+        40.0,
+        200.0
       ],
       "performance_score": 21.06,
       "customer_equity_score": 42.15,
@@ -1603,22 +2407,31 @@
       "transactions": 1609,
       "revenue_share": 0.006275221398830533,
       "unit_share": 0.003132377321588192,
-      "on_hand_units": 187.0,
-      "units_received": 1642.0,
+      "on_hand_units": 2,
+      "units_received": 543,
       "sell_through_true": 0.9987819732034104,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 72.73934120571784,
-      "begin_on_hand_units": 187.0,
-      "end_on_hand_units": 187.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 2,
       "months": [
+        "2025-02",
+        "2025-05",
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        187.0
+        0,
+        0,
+        0,
+        2
       ],
       "monthly_received": [
-        1642.0
+        213.0,
+        90.0,
+        170.0,
+        70.0
       ],
       "performance_score": 19.16,
       "customer_equity_score": 42.27,
@@ -1633,22 +2446,37 @@
       "transactions": 2141,
       "revenue_share": 0.0038884415381526235,
       "unit_share": 0.004337578595930965,
-      "on_hand_units": 259.0,
-      "units_received": 1937.0,
+      "on_hand_units": 130,
+      "units_received": 705,
       "sell_through_true": 1.1724315952503872,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 33.87312470808034,
-      "begin_on_hand_units": 259.0,
-      "end_on_hand_units": 259.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 130,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-05",
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        259.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        130
       ],
       "monthly_received": [
-        1937.0
+        80.0,
+        150.0,
+        130.0,
+        30.0,
+        25.0,
+        290.0
       ],
       "performance_score": 20.26,
       "customer_equity_score": 38.39,
@@ -1663,22 +2491,25 @@
       "transactions": 739,
       "revenue_share": 0.0017044459907901697,
       "unit_share": 0.0015127090479864925,
-      "on_hand_units": 143.0,
-      "units_received": 491.0,
+      "on_hand_units": 42,
+      "units_received": 351,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 43.01650879566982,
-      "begin_on_hand_units": 143.0,
-      "end_on_hand_units": 143.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 42,
       "months": [
+        "2025-02",
         "2025-09"
       ],
       "monthly_on_hand": [
-        143.0
+        0,
+        42
       ],
       "monthly_received": [
-        491.0
+        249.0,
+        102.0
       ],
       "performance_score": 21.87,
       "customer_equity_score": 39.3,
@@ -1693,22 +2524,28 @@
       "transactions": 311,
       "revenue_share": 0.0009491842315930686,
       "unit_share": 0.0006398453675195391,
-      "on_hand_units": 102.0,
-      "units_received": 217.0,
+      "on_hand_units": 30,
+      "units_received": 352,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 56.92282958199357,
-      "begin_on_hand_units": 102.0,
-      "end_on_hand_units": 102.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 30,
       "months": [
+        "2025-01",
+        "2025-03",
         "2025-09"
       ],
       "monthly_on_hand": [
-        102.0
+        0,
+        0,
+        30
       ],
       "monthly_received": [
-        217.0
+        200.0,
+        72.0,
+        80.0
       ],
       "performance_score": 20.95,
       "customer_equity_score": 40.69,
@@ -1723,22 +2560,31 @@
       "transactions": 780,
       "revenue_share": 0.0018777698302937784,
       "unit_share": 0.0015871985086827972,
-      "on_hand_units": 73.0,
-      "units_received": 4.0,
+      "on_hand_units": 0,
+      "units_received": 900,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 44.89976923076923,
-      "begin_on_hand_units": 73.0,
-      "end_on_hand_units": 73.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01",
+        "2025-03",
+        "2025-05",
+        "2025-06"
       ],
       "monthly_on_hand": [
-        73.0
+        0,
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        4.0
+        450.0,
+        150.0,
+        150.0,
+        150.0
       ],
       "performance_score": 22.02,
       "customer_equity_score": 39.49,
@@ -1753,22 +2599,43 @@
       "transactions": 2194,
       "revenue_share": 0.005797699642497691,
       "unit_share": 0.004287918955466762,
-      "on_hand_units": 120.0,
-      "units_received": 2141.0,
+      "on_hand_units": 93,
+      "units_received": 779,
       "sell_through_true": 1.0485754320411023,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 49.285077484047406,
-      "begin_on_hand_units": 120.0,
-      "end_on_hand_units": 120.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 93,
       "months": [
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        120.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        93
       ],
       "monthly_received": [
-        2141.0
+        79.0,
+        40.0,
+        90.0,
+        140.0,
+        90.0,
+        60.0,
+        120.0,
+        160.0
       ],
       "performance_score": 19.97,
       "customer_equity_score": 39.93,
@@ -1783,22 +2650,25 @@
       "transactions": 302,
       "revenue_share": 0.0009112763773548821,
       "unit_share": 0.0005825457823685357,
-      "on_hand_units": 28.0,
-      "units_received": 65.0,
+      "on_hand_units": 0,
+      "units_received": 360,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 56.27811258278146,
-      "begin_on_hand_units": 28.0,
-      "end_on_hand_units": 28.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01",
+        "2025-05"
       ],
       "monthly_on_hand": [
-        28.0
+        0,
+        0
       ],
       "monthly_received": [
-        65.0
+        120.0,
+        240.0
       ],
       "performance_score": 20.9,
       "customer_equity_score": 40.63,
@@ -1813,22 +2683,22 @@
       "transactions": 1805,
       "revenue_share": 0.0031239914096526863,
       "unit_share": 0.00393075154135884,
-      "on_hand_units": 192.0,
-      "units_received": 1879.0,
+      "on_hand_units": 281,
+      "units_received": 185,
       "sell_through_true": 1.0952634379989357,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 32.27966204986149,
-      "begin_on_hand_units": 192.0,
-      "end_on_hand_units": 192.0,
+      "begin_on_hand_units": 281,
+      "end_on_hand_units": 281,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        192.0
+        281
       ],
       "monthly_received": [
-        1879.0
+        185.0
       ],
       "performance_score": 18.51,
       "customer_equity_score": 38.23,
@@ -1843,22 +2713,37 @@
       "transactions": 121,
       "revenue_share": 0.0009212068078770168,
       "unit_share": 0.00022346838208891367,
-      "on_hand_units": 48.0,
-      "units_received": 121.0,
+      "on_hand_units": 21,
+      "units_received": 102,
       "sell_through_true": 0.9669421487603306,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 141.99338842975206,
-      "begin_on_hand_units": 48.0,
-      "end_on_hand_units": 48.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 21,
       "months": [
+        "2025-01",
+        "2025-03",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        48.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        21
       ],
       "monthly_received": [
-        121.0
+        18.0,
+        6.0,
+        12.0,
+        6.0,
+        12.0,
+        48.0
       ],
       "performance_score": 13.65,
       "customer_equity_score": 49.2,
@@ -1873,22 +2758,22 @@
       "transactions": 3370,
       "revenue_share": 0.0013522934400065495,
       "unit_share": 0.009706549724579993,
-      "on_hand_units": 249.0,
-      "units_received": 4909.0,
+      "on_hand_units": 4,
+      "units_received": 264,
       "sell_through_true": 1.0352413933591362,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 7.4840623145400595,
-      "begin_on_hand_units": 249.0,
-      "end_on_hand_units": 249.0,
+      "begin_on_hand_units": 4,
+      "end_on_hand_units": 4,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        249.0
+        4
       ],
       "monthly_received": [
-        4909.0
+        264.0
       ],
       "performance_score": 18.86,
       "customer_equity_score": 35.75,
@@ -1903,22 +2788,28 @@
       "transactions": 1559,
       "revenue_share": 0.003297909863240256,
       "unit_share": 0.003120917404557991,
-      "on_hand_units": 216.0,
-      "units_received": 1621.0,
+      "on_hand_units": 80,
+      "units_received": 344,
       "sell_through_true": 1.0080197409006786,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 39.45381654906992,
-      "begin_on_hand_units": 216.0,
-      "end_on_hand_units": 216.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 80,
       "months": [
+        "2025-02",
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        216.0
+        0,
+        0,
+        80
       ],
       "monthly_received": [
-        1621.0
+        6.0,
+        50.0,
+        288.0
       ],
       "performance_score": 17.13,
       "customer_equity_score": 38.95,
@@ -1933,22 +2824,34 @@
       "transactions": 2273,
       "revenue_share": 0.0033973026367428065,
       "unit_share": 0.0046871060653520865,
-      "on_hand_units": 180.0,
-      "units_received": 2285.0,
+      "on_hand_units": 57,
+      "units_received": 926,
       "sell_through_true": 1.073960612691466,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 27.876044874615047,
-      "begin_on_hand_units": 180.0,
-      "end_on_hand_units": 180.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 57,
       "months": [
+        "2025-01",
+        "2025-05",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        180.0
+        0,
+        0,
+        0,
+        0,
+        57
       ],
       "monthly_received": [
-        2285.0
+        585.0,
+        10.0,
+        11.0,
+        40.0,
+        280.0
       ],
       "performance_score": 18.74,
       "customer_equity_score": 37.79,
@@ -1963,22 +2866,43 @@
       "transactions": 625,
       "revenue_share": 0.0020748283692155257,
       "unit_share": 0.001189921384969173,
-      "on_hand_units": 70.0,
-      "units_received": 497.0,
+      "on_hand_units": 10,
+      "units_received": 364,
       "sell_through_true": 1.2535211267605635,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 61.915376,
-      "begin_on_hand_units": 70.0,
-      "end_on_hand_units": 70.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 10,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        70.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
       ],
       "monthly_received": [
-        497.0
+        20.0,
+        24.0,
+        23.0,
+        24.0,
+        48.0,
+        112.0,
+        50.0,
+        63.0
       ],
       "performance_score": 18.71,
       "customer_equity_score": 41.19,
@@ -1993,22 +2917,40 @@
       "transactions": 1364,
       "revenue_share": 0.003976532354688699,
       "unit_share": 0.002679710598895264,
-      "on_hand_units": 132.0,
-      "units_received": 1393.0,
+      "on_hand_units": 104,
+      "units_received": 841,
       "sell_through_true": 1.0071787508973438,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 54.3734017595308,
-      "begin_on_hand_units": 132.0,
-      "end_on_hand_units": 132.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 104,
       "months": [
+        "2025-02",
+        "2025-03",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        132.0
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        104
       ],
       "monthly_received": [
-        1393.0
+        25.0,
+        10.0,
+        55.0,
+        50.0,
+        115.0,
+        200.0,
+        386.0
       ],
       "performance_score": 17.42,
       "customer_equity_score": 40.44,
@@ -2023,22 +2965,28 @@
       "transactions": 936,
       "revenue_share": 0.0028138382370700194,
       "unit_share": 0.001944365922790719,
-      "on_hand_units": 142.0,
-      "units_received": 961.0,
+      "on_hand_units": 28,
+      "units_received": 124,
       "sell_through_true": 1.0593132154006244,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 56.06858974358974,
-      "begin_on_hand_units": 142.0,
-      "end_on_hand_units": 142.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 28,
       "months": [
+        "2025-05",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        142.0
+        0,
+        0,
+        28
       ],
       "monthly_received": [
-        961.0
+        24.0,
+        64.0,
+        36.0
       ],
       "performance_score": 16.97,
       "customer_equity_score": 40.61,
@@ -2053,22 +3001,28 @@
       "transactions": 2426,
       "revenue_share": 0.005728916358119818,
       "unit_share": 0.004715755857927589,
-      "on_hand_units": 114.0,
-      "units_received": 2666.0,
+      "on_hand_units": 437,
+      "units_received": 890,
       "sell_through_true": 0.9261065266316579,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 44.043116240725475,
-      "begin_on_hand_units": 114.0,
-      "end_on_hand_units": 114.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 437,
       "months": [
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        114.0
+        0,
+        89,
+        437
       ],
       "monthly_received": [
-        2666.0
+        80.0,
+        100.0,
+        710.0
       ],
       "performance_score": 18.46,
       "customer_equity_score": 39.4,
@@ -2083,22 +3037,37 @@
       "transactions": 687,
       "revenue_share": 0.002983605115497885,
       "unit_share": 0.0013694600851089837,
-      "on_hand_units": 140.0,
-      "units_received": 780.0,
+      "on_hand_units": 0,
+      "units_received": 505,
       "sell_through_true": 0.9192307692307692,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 80.99924308588065,
-      "begin_on_hand_units": 140.0,
-      "end_on_hand_units": 140.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-05",
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        140.0
+        0,
+        0,
+        29,
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        780.0
+        25.0,
+        300.0,
+        60.0,
+        50.0,
+        20.0,
+        50.0
       ],
       "performance_score": 14.99,
       "customer_equity_score": 43.1,
@@ -2113,22 +3082,22 @@
       "transactions": 229,
       "revenue_share": 0.00045450177339253925,
       "unit_share": 0.00044693676417782735,
-      "on_hand_units": 41.0,
-      "units_received": 88.0,
+      "on_hand_units": 0,
+      "units_received": 160,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 37.01659388646288,
-      "begin_on_hand_units": 41.0,
-      "end_on_hand_units": 41.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01"
       ],
       "monthly_on_hand": [
-        41.0
+        0
       ],
       "monthly_received": [
-        88.0
+        160.0
       ],
       "performance_score": 20.52,
       "customer_equity_score": 38.7,
@@ -2143,22 +3112,25 @@
       "transactions": 206,
       "revenue_share": 0.0003316220116592176,
       "unit_share": 0.00048322650144012956,
-      "on_hand_units": 63.0,
-      "units_received": 104.0,
+      "on_hand_units": 0,
+      "units_received": 172,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 30.024271844660195,
-      "begin_on_hand_units": 63.0,
-      "end_on_hand_units": 63.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-02",
+        "2025-06"
       ],
       "monthly_on_hand": [
-        63.0
+        0,
+        0
       ],
       "monthly_received": [
-        104.0
+        30.0,
+        142.0
       ],
       "performance_score": 20.44,
       "customer_equity_score": 38.0,
@@ -2173,22 +3145,28 @@
       "transactions": 457,
       "revenue_share": 0.0008140802980831607,
       "unit_share": 0.000947353141163258,
-      "on_hand_units": 27.0,
-      "units_received": 168.0,
+      "on_hand_units": 0,
+      "units_received": 180,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 33.22365426695842,
-      "begin_on_hand_units": 27.0,
-      "end_on_hand_units": 27.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01",
+        "2025-05",
+        "2025-06"
       ],
       "monthly_on_hand": [
-        27.0
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        168.0
+        80.0,
+        60.0,
+        40.0
       ],
       "performance_score": 20.99,
       "customer_equity_score": 38.32,
@@ -2203,22 +3181,25 @@
       "transactions": 128,
       "revenue_share": 0.0003010280715051756,
       "unit_share": 0.0002463882161493151,
-      "on_hand_units": 15.0,
-      "units_received": 87.0,
+      "on_hand_units": 0,
+      "units_received": 262,
       "sell_through_true": 1.4827586206896552,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 43.8625,
-      "begin_on_hand_units": 15.0,
-      "end_on_hand_units": 15.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01",
+        "2025-02"
       ],
       "monthly_on_hand": [
-        15.0
+        0,
+        0
       ],
       "monthly_received": [
-        87.0
+        182.0,
+        80.0
       ],
       "performance_score": 20.09,
       "customer_equity_score": 39.39,
@@ -2233,22 +3214,28 @@
       "transactions": 32,
       "revenue_share": 7.206143632497793e-05,
       "unit_share": 6.111955749440375e-05,
-      "on_hand_units": 19.0,
-      "units_received": 9.0,
+      "on_hand_units": 14,
+      "units_received": 88,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 42.0,
-      "begin_on_hand_units": 19.0,
-      "end_on_hand_units": 19.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 14,
       "months": [
+        "2025-01",
+        "2025-03",
         "2025-09"
       ],
       "monthly_on_hand": [
-        19.0
+        0,
+        0,
+        14
       ],
       "monthly_received": [
-        9.0
+        8.0,
+        14.0,
+        66.0
       ],
       "performance_score": 20.08,
       "customer_equity_score": 39.2,
@@ -2263,22 +3250,22 @@
       "transactions": 10,
       "revenue_share": 2.499094901121444e-05,
       "unit_share": 1.5279889373600936e-05,
-      "on_hand_units": 4.0,
-      "units_received": 2.0,
+      "on_hand_units": 3,
+      "units_received": 30,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 46.61,
-      "begin_on_hand_units": 4.0,
-      "end_on_hand_units": 4.0,
+      "begin_on_hand_units": 3,
+      "end_on_hand_units": 3,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        4.0
+        3
       ],
       "monthly_received": [
-        2.0
+        30.0
       ],
       "performance_score": 20.02,
       "customer_equity_score": 39.66,
@@ -2293,22 +3280,22 @@
       "transactions": 671,
       "revenue_share": 0.0011682086404803044,
       "unit_share": 0.0013809200021391846,
-      "on_hand_units": 114.0,
-      "units_received": 579.0,
+      "on_hand_units": 7,
+      "units_received": 141,
       "sell_through_true": 1.2487046632124352,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 32.470894187779436,
-      "begin_on_hand_units": 114.0,
-      "end_on_hand_units": 114.0,
+      "begin_on_hand_units": 7,
+      "end_on_hand_units": 7,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        114.0
+        7
       ],
       "monthly_received": [
-        579.0
+        141.0
       ],
       "performance_score": 18.07,
       "customer_equity_score": 38.25,
@@ -2323,22 +3310,31 @@
       "transactions": 2498,
       "revenue_share": 0.004436171186276399,
       "unit_share": 0.0049067544750976,
-      "on_hand_units": 116.0,
-      "units_received": 2696.0,
+      "on_hand_units": 4,
+      "units_received": 893,
       "sell_through_true": 0.952893175074184,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 33.12166933546837,
-      "begin_on_hand_units": 116.0,
-      "end_on_hand_units": 116.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 4,
       "months": [
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        116.0
+        0,
+        0,
+        0,
+        4
       ],
       "monthly_received": [
-        2696.0
+        8.0,
+        12.0,
+        111.0,
+        762.0
       ],
       "performance_score": 17.97,
       "customer_equity_score": 38.31,
@@ -2353,22 +3349,28 @@
       "transactions": 1238,
       "revenue_share": 0.0020909896475913253,
       "unit_share": 0.0026166810552291603,
-      "on_hand_units": 135.0,
-      "units_received": 1247.0,
+      "on_hand_units": 56,
+      "units_received": 180,
       "sell_through_true": 1.0986367281475542,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 31.501235864297254,
-      "begin_on_hand_units": 135.0,
-      "end_on_hand_units": 135.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 56,
       "months": [
+        "2025-05",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        135.0
+        0,
+        0,
+        56
       ],
       "monthly_received": [
-        1247.0
+        60.0,
+        20.0,
+        100.0
       ],
       "performance_score": 17.26,
       "customer_equity_score": 38.15,
@@ -2383,22 +3385,22 @@
       "transactions": 7,
       "revenue_share": 1.1795770827005313e-05,
       "unit_share": 1.3369903201900818e-05,
-      "on_hand_units": 9.0,
-      "units_received": 4.0,
+      "on_hand_units": 0,
+      "units_received": 80,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 31.428571428571427,
-      "begin_on_hand_units": 9.0,
-      "end_on_hand_units": 9.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01"
       ],
       "monthly_on_hand": [
-        9.0
+        0
       ],
       "monthly_received": [
-        4.0
+        80.0
       ],
       "performance_score": 20.01,
       "customer_equity_score": 38.14,
@@ -2413,22 +3415,28 @@
       "transactions": 2025,
       "revenue_share": 0.00037827482145142484,
       "unit_share": 0.004656546286604885,
-      "on_hand_units": 88.0,
-      "units_received": 1868.0,
+      "on_hand_units": 63,
+      "units_received": 636,
       "sell_through_true": 1.3051391862955033,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 3.4840049382716054,
-      "begin_on_hand_units": 88.0,
-      "end_on_hand_units": 88.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 63,
       "months": [
+        "2025-02",
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        88.0
+        0,
+        0,
+        63
       ],
       "monthly_received": [
-        1868.0
+        90.0,
+        144.0,
+        402.0
       ],
       "performance_score": 19.63,
       "customer_equity_score": 35.35,
@@ -2443,22 +3451,22 @@
       "transactions": 82,
       "revenue_share": 8.568018991615678e-05,
       "unit_share": 0.00015279889373600935,
-      "on_hand_units": 12.0,
-      "units_received": 4.0,
+      "on_hand_units": 0,
+      "units_received": 120,
       "sell_through_true": 1.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 19.48780487804878,
-      "begin_on_hand_units": 12.0,
-      "end_on_hand_units": 12.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-04"
       ],
       "monthly_on_hand": [
-        12.0
+        0
       ],
       "monthly_received": [
-        4.0
+        120.0
       ],
       "performance_score": 20.13,
       "customer_equity_score": 36.95,
@@ -2473,22 +3481,22 @@
       "transactions": 1468,
       "revenue_share": 0.002872917891428477,
       "unit_share": 0.00294328869058988,
-      "on_hand_units": 92.0,
-      "units_received": 1516.0,
+      "on_hand_units": 55,
+      "units_received": 100,
       "sell_through_true": 1.016490765171504,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 36.500054495912806,
-      "begin_on_hand_units": 92.0,
-      "end_on_hand_units": 92.0,
+      "begin_on_hand_units": 55,
+      "end_on_hand_units": 55,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        92.0
+        55
       ],
       "monthly_received": [
-        1516.0
+        100.0
       ],
       "performance_score": 16.86,
       "customer_equity_score": 38.65,
@@ -2503,22 +3511,28 @@
       "transactions": 3478,
       "revenue_share": 0.0004900510096367259,
       "unit_share": 0.007764093787960975,
-      "on_hand_units": 115.0,
-      "units_received": 3570.0,
+      "on_hand_units": 146,
+      "units_received": 1222,
       "sell_through_true": 1.138655462184874,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 2.6278953421506612,
-      "begin_on_hand_units": 115.0,
-      "end_on_hand_units": 115.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 146,
       "months": [
+        "2024-08",
+        "2025-01",
         "2025-09"
       ],
       "monthly_on_hand": [
-        115.0
+        0,
+        0,
+        146
       ],
       "monthly_received": [
-        3570.0
+        24.0,
+        490.0,
+        708.0
       ],
       "performance_score": 18.8,
       "customer_equity_score": 35.26,
@@ -2533,22 +3547,25 @@
       "transactions": 1084,
       "revenue_share": 0.003333921815403702,
       "unit_share": 0.0021124447059003293,
-      "on_hand_units": 93.0,
-      "units_received": 1241.0,
+      "on_hand_units": 165,
+      "units_received": 320,
       "sell_through_true": 0.8912167606768735,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 57.361761992619925,
-      "begin_on_hand_units": 93.0,
-      "end_on_hand_units": 93.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 165,
       "months": [
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        93.0
+        0,
+        165
       ],
       "monthly_received": [
-        1241.0
+        140.0,
+        180.0
       ],
       "performance_score": 15.18,
       "customer_equity_score": 40.74,
@@ -2563,22 +3580,25 @@
       "transactions": 1269,
       "revenue_share": 0.0035475190973677127,
       "unit_share": 0.0025536515115630563,
-      "on_hand_units": 53.0,
-      "units_received": 1391.0,
+      "on_hand_units": 98,
+      "units_received": 180,
       "sell_through_true": 0.9611790079079798,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 52.13861308116627,
-      "begin_on_hand_units": 53.0,
-      "end_on_hand_units": 53.0,
+      "begin_on_hand_units": 29,
+      "end_on_hand_units": 98,
       "months": [
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        53.0
+        29,
+        98
       ],
       "monthly_received": [
-        1391.0
+        60.0,
+        120.0
       ],
       "performance_score": 16.45,
       "customer_equity_score": 40.21,
@@ -2593,22 +3613,25 @@
       "transactions": 994,
       "revenue_share": 0.0033641136270068234,
       "unit_share": 0.0019462759089624191,
-      "on_hand_units": 50.0,
-      "units_received": 1090.0,
+      "on_hand_units": 110,
+      "units_received": 168,
       "sell_through_true": 0.9348623853211009,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 63.121981891348085,
-      "begin_on_hand_units": 50.0,
-      "end_on_hand_units": 50.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 110,
       "months": [
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        50.0
+        0,
+        110
       ],
       "monthly_received": [
-        1090.0
+        24.0,
+        144.0
       ],
       "performance_score": 15.71,
       "customer_equity_score": 41.31,
@@ -2623,22 +3646,25 @@
       "transactions": 21,
       "revenue_share": 3.614867587075902e-05,
       "unit_share": 4.010970960570246e-05,
-      "on_hand_units": 17.0,
-      "units_received": 15.0,
+      "on_hand_units": 5,
+      "units_received": 40,
       "sell_through_true": 1.4,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 32.10476190476191,
-      "begin_on_hand_units": 17.0,
-      "end_on_hand_units": 17.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 5,
       "months": [
+        "2024-09",
         "2025-09"
       ],
       "monthly_on_hand": [
-        17.0
+        0,
+        5
       ],
       "monthly_received": [
-        15.0
+        5.0,
+        35.0
       ],
       "performance_score": 18.71,
       "customer_equity_score": 38.21,
@@ -2653,22 +3679,31 @@
       "transactions": 1053,
       "revenue_share": 0.0012882027277322198,
       "unit_share": 0.0020799749409814274,
-      "on_hand_units": 47.0,
-      "units_received": 864.0,
+      "on_hand_units": 1,
+      "units_received": 475,
       "sell_through_true": 1.2604166666666667,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 22.816666666666666,
-      "begin_on_hand_units": 47.0,
-      "end_on_hand_units": 47.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1,
       "months": [
+        "2025-02",
+        "2025-06",
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        47.0
+        0,
+        0,
+        0,
+        1
       ],
       "monthly_received": [
-        864.0
+        75.0,
+        100.0,
+        200.0,
+        100.0
       ],
       "performance_score": 18.61,
       "customer_equity_score": 37.28,
@@ -2683,22 +3718,31 @@
       "transactions": 1005,
       "revenue_share": 0.002963700824570116,
       "unit_share": 0.00195964581216432,
-      "on_hand_units": 73.0,
-      "units_received": 1109.0,
+      "on_hand_units": 331,
+      "units_received": 560,
       "sell_through_true": 0.9251577998196574,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 55.00024875621891,
-      "begin_on_hand_units": 73.0,
-      "end_on_hand_units": 73.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 331,
       "months": [
+        "2025-03",
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        73.0
+        0,
+        0,
+        0,
+        331
       ],
       "monthly_received": [
-        1109.0
+        50.0,
+        20.0,
+        20.0,
+        470.0
       ],
       "performance_score": 15.3,
       "customer_equity_score": 40.5,
@@ -2713,22 +3757,31 @@
       "transactions": 432,
       "revenue_share": 0.0009902865950397685,
       "unit_share": 0.0008862335836688542,
-      "on_hand_units": 116.0,
-      "units_received": 439.0,
+      "on_hand_units": 0,
+      "units_received": 80,
       "sell_through_true": 1.0569476082004556,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 42.753680555555555,
-      "begin_on_hand_units": 116.0,
-      "end_on_hand_units": 116.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01",
+        "2025-04",
+        "2025-06",
+        "2025-07"
       ],
       "monthly_on_hand": [
-        116.0
+        0,
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        439.0
+        30.0,
+        20.0,
+        10.0,
+        20.0
       ],
       "performance_score": 15.18,
       "customer_equity_score": 39.28,
@@ -2743,22 +3796,25 @@
       "transactions": 1138,
       "revenue_share": 0.003145399125189497,
       "unit_share": 0.002267153585808039,
-      "on_hand_units": 41.0,
-      "units_received": 1224.0,
+      "on_hand_units": 1,
+      "units_received": 448,
       "sell_through_true": 0.9697712418300654,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 51.55014059753954,
-      "begin_on_hand_units": 41.0,
-      "end_on_hand_units": 41.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1,
       "months": [
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        41.0
+        0,
+        1
       ],
       "monthly_received": [
-        1224.0
+        288.0,
+        160.0
       ],
       "performance_score": 16.15,
       "customer_equity_score": 40.16,
@@ -2773,22 +3829,31 @@
       "transactions": 1100,
       "revenue_share": 0.0017393764852373398,
       "unit_share": 0.002301533336898641,
-      "on_hand_units": 128.0,
-      "units_received": 1203.0,
+      "on_hand_units": 4,
+      "units_received": 180,
       "sell_through_true": 1.00166251039069,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 29.49152727272727,
-      "begin_on_hand_units": 128.0,
-      "end_on_hand_units": 128.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 4,
       "months": [
+        "2025-03",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        128.0
+        0,
+        0,
+        0,
+        4
       ],
       "monthly_received": [
-        1203.0
+        5.0,
+        25.0,
+        25.0,
+        125.0
       ],
       "performance_score": 15.58,
       "customer_equity_score": 37.95,
@@ -2803,22 +3868,25 @@
       "transactions": 750,
       "revenue_share": 0.0014887040232212487,
       "unit_share": 0.0014821492692392907,
-      "on_hand_units": 123.0,
-      "units_received": 776.0,
+      "on_hand_units": 79,
+      "units_received": 171,
       "sell_through_true": 1.0,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 37.0206,
-      "begin_on_hand_units": 123.0,
-      "end_on_hand_units": 123.0,
+      "begin_on_hand_units": 20,
+      "end_on_hand_units": 79,
       "months": [
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        123.0
+        20,
+        79
       ],
       "monthly_received": [
-        776.0
+        26.0,
+        145.0
       ],
       "performance_score": 15.03,
       "customer_equity_score": 38.7,
@@ -2833,22 +3901,22 @@
       "transactions": 338,
       "revenue_share": 0.0008606408863943569,
       "unit_share": 0.0006952349664988425,
-      "on_hand_units": 112.0,
-      "units_received": 0.0,
+      "on_hand_units": 0,
+      "units_received": 749,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 47.48994082840237,
-      "begin_on_hand_units": 112.0,
-      "end_on_hand_units": 112.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01"
       ],
       "monthly_on_hand": [
-        112.0
+        0
       ],
       "monthly_received": [
-        0.0
+        749.0
       ],
       "performance_score": 14.03,
       "customer_equity_score": 39.75,
@@ -2863,22 +3931,28 @@
       "transactions": 332,
       "revenue_share": 0.0008815301241861808,
       "unit_share": 0.0006627652015799405,
-      "on_hand_units": 98.0,
-      "units_received": 0.0,
+      "on_hand_units": 0,
+      "units_received": 480,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 49.52168674698795,
-      "begin_on_hand_units": 98.0,
-      "end_on_hand_units": 98.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01",
+        "2025-02",
+        "2025-03"
       ],
       "monthly_on_hand": [
-        98.0
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        0.0
+        240.0,
+        120.0,
+        120.0
       ],
       "performance_score": 14.03,
       "customer_equity_score": 39.95,
@@ -2893,22 +3967,25 @@
       "transactions": 906,
       "revenue_share": 0.001959415330415698,
       "unit_share": 0.0020532351345776256,
-      "on_hand_units": 85.0,
-      "units_received": 1144.0,
+      "on_hand_units": 35,
+      "units_received": 154,
       "sell_through_true": 0.9396853146853147,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 40.336169977924946,
-      "begin_on_hand_units": 85.0,
-      "end_on_hand_units": 85.0,
+      "begin_on_hand_units": 14,
+      "end_on_hand_units": 35,
       "months": [
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        85.0
+        14,
+        35
       ],
       "monthly_received": [
-        1144.0
+        20.0,
+        134.0
       ],
       "performance_score": 14.81,
       "customer_equity_score": 39.03,
@@ -2923,22 +4000,28 @@
       "transactions": 569,
       "revenue_share": 0.002029242540511761,
       "unit_share": 0.0011364417721615695,
-      "on_hand_units": 34.0,
-      "units_received": 665.0,
+      "on_hand_units": 70,
+      "units_received": 270,
       "sell_through_true": 0.8947368421052632,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 66.51476274165202,
-      "begin_on_hand_units": 34.0,
-      "end_on_hand_units": 34.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 70,
       "months": [
+        "2025-06",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        34.0
+        0,
+        0,
+        70
       ],
       "monthly_received": [
-        665.0
+        50.0,
+        40.0,
+        180.0
       ],
       "performance_score": 13.87,
       "customer_equity_score": 41.65,
@@ -2953,22 +4036,22 @@
       "transactions": 85,
       "revenue_share": 0.00018165487073588184,
       "unit_share": 0.00016616879693791018,
-      "on_hand_units": 100.0,
-      "units_received": 85.0,
+      "on_hand_units": 0,
+      "units_received": 80,
       "sell_through_true": 1.0235294117647058,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 39.858823529411765,
-      "begin_on_hand_units": 100.0,
-      "end_on_hand_units": 100.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01"
       ],
       "monthly_on_hand": [
-        100.0
+        0
       ],
       "monthly_received": [
-        85.0
+        80.0
       ],
       "performance_score": 13.85,
       "customer_equity_score": 38.99,
@@ -2983,22 +4066,28 @@
       "transactions": 806,
       "revenue_share": 0.0019905760037408375,
       "unit_share": 0.0015719186193091962,
-      "on_hand_units": 33.0,
-      "units_received": 855.0,
+      "on_hand_units": 0,
+      "units_received": 200,
       "sell_through_true": 0.9625730994152046,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 46.06171215880893,
-      "begin_on_hand_units": 33.0,
-      "end_on_hand_units": 33.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        33.0
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        855.0
+        125.0,
+        25.0,
+        50.0
       ],
       "performance_score": 14.93,
       "customer_equity_score": 39.61,
@@ -3013,22 +4102,28 @@
       "transactions": 1308,
       "revenue_share": 0.000350664675145214,
       "unit_share": 0.002597581193512159,
-      "on_hand_units": 49.0,
-      "units_received": 1121.0,
+      "on_hand_units": 33,
+      "units_received": 620,
       "sell_through_true": 1.2132024977698483,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 5.000122324159022,
-      "begin_on_hand_units": 49.0,
-      "end_on_hand_units": 49.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 33,
       "months": [
+        "2025-01",
+        "2025-03",
         "2025-09"
       ],
       "monthly_on_hand": [
-        49.0
+        0,
+        0,
+        33
       ],
       "monthly_received": [
-        1121.0
+        80.0,
+        160.0,
+        380.0
       ],
       "performance_score": 17.52,
       "customer_equity_score": 35.5,
@@ -3043,22 +4138,22 @@
       "transactions": 269,
       "revenue_share": 0.00019083412512489688,
       "unit_share": 0.0005672658929949347,
-      "on_hand_units": 165.0,
-      "units_received": 0.0,
+      "on_hand_units": 0,
+      "units_received": 550,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 13.231226765799256,
-      "begin_on_hand_units": 165.0,
-      "end_on_hand_units": 165.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01"
       ],
       "monthly_on_hand": [
-        165.0
+        0
       ],
       "monthly_received": [
-        0.0
+        550.0
       ],
       "performance_score": 13.5,
       "customer_equity_score": 36.32,
@@ -3073,22 +4168,25 @@
       "transactions": 16,
       "revenue_share": 0.00011116977833051281,
       "unit_share": 3.055977874720187e-05,
-      "on_hand_units": 10.0,
-      "units_received": 28.0,
+      "on_hand_units": 4,
+      "units_received": 13,
       "sell_through_true": 0.5714285714285714,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 129.5875,
-      "begin_on_hand_units": 10.0,
-      "end_on_hand_units": 10.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 4,
       "months": [
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        10.0
+        0,
+        4
       ],
       "monthly_received": [
-        28.0
+        2.0,
+        11.0
       ],
       "performance_score": 7.71,
       "customer_equity_score": 47.96,
@@ -3103,22 +4201,31 @@
       "transactions": 878,
       "revenue_share": 0.0014519001458981895,
       "unit_share": 0.0017705571811660083,
-      "on_hand_units": 41.0,
-      "units_received": 985.0,
+      "on_hand_units": 77,
+      "units_received": 335,
       "sell_through_true": 0.9411167512690355,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 30.841719817767654,
-      "begin_on_hand_units": 41.0,
-      "end_on_hand_units": 41.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 77,
       "months": [
+        "2025-05",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        41.0
+        0,
+        0,
+        0,
+        77
       ],
       "monthly_received": [
-        985.0
+        30.0,
+        75.0,
+        50.0,
+        180.0
       ],
       "performance_score": 14.34,
       "customer_equity_score": 38.08,
@@ -3133,22 +4240,25 @@
       "transactions": 481,
       "revenue_share": 0.0009459940117557648,
       "unit_share": 0.0009626330305368589,
-      "on_hand_units": 27.0,
-      "units_received": 0.0,
+      "on_hand_units": 0,
+      "units_received": 768,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 36.68087318087318,
-      "begin_on_hand_units": 27.0,
-      "end_on_hand_units": 27.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01",
+        "2025-06"
       ],
       "monthly_on_hand": [
-        27.0
+        0,
+        0
       ],
       "monthly_received": [
-        0.0
+        302.0,
+        466.0
       ],
       "performance_score": 14.21,
       "customer_equity_score": 38.67,
@@ -3163,22 +4273,22 @@
       "transactions": 210,
       "revenue_share": 0.0006155247686091864,
       "unit_share": 0.00040873704074382503,
-      "on_hand_units": 9.0,
-      "units_received": 227.0,
+      "on_hand_units": 5,
+      "units_received": 191,
       "sell_through_true": 0.9427312775330396,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 54.666666666666664,
-      "begin_on_hand_units": 9.0,
-      "end_on_hand_units": 9.0,
+      "begin_on_hand_units": 5,
+      "end_on_hand_units": 5,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        9.0
+        5
       ],
       "monthly_received": [
-        227.0
+        191.0
       ],
       "performance_score": 13.19,
       "customer_equity_score": 40.47,
@@ -3193,22 +4303,22 @@
       "transactions": 91,
       "revenue_share": 0.00017939222742270174,
       "unit_share": 0.00020054854802851226,
-      "on_hand_units": 57.0,
-      "units_received": 0.0,
+      "on_hand_units": 0,
+      "units_received": 420,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 36.76703296703297,
-      "begin_on_hand_units": 57.0,
-      "end_on_hand_units": 57.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01"
       ],
       "monthly_on_hand": [
-        57.0
+        0
       ],
       "monthly_received": [
-        0.0
+        420.0
       ],
       "performance_score": 13.33,
       "customer_equity_score": 38.68,
@@ -3223,22 +4333,22 @@
       "transactions": 3,
       "revenue_share": 8.042571018412715e-06,
       "unit_share": 5.72995851510035e-06,
-      "on_hand_units": 16.0,
-      "units_received": 0.0,
+      "on_hand_units": 1,
+      "units_received": 20,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 50.0,
-      "begin_on_hand_units": 16.0,
-      "end_on_hand_units": 16.0,
+      "begin_on_hand_units": 1,
+      "end_on_hand_units": 1,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        16.0
+        1
       ],
       "monthly_received": [
-        0.0
+        20.0
       ],
       "performance_score": 13.13,
       "customer_equity_score": 40.0,
@@ -3253,22 +4363,22 @@
       "transactions": 1056,
       "revenue_share": 0.0014025439599009931,
       "unit_share": 0.0021067147473852288,
-      "on_hand_units": 52.0,
-      "units_received": 1216.0,
+      "on_hand_units": 110,
+      "units_received": 497,
       "sell_through_true": 0.9070723684210527,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 24.771306818181817,
-      "begin_on_hand_units": 52.0,
-      "end_on_hand_units": 52.0,
+      "begin_on_hand_units": 110,
+      "end_on_hand_units": 110,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        52.0
+        110
       ],
       "monthly_received": [
-        1216.0
+        497.0
       ],
       "performance_score": 13.99,
       "customer_equity_score": 37.48,
@@ -3283,22 +4393,22 @@
       "transactions": 1,
       "revenue_share": 2.171494174971433e-06,
       "unit_share": 1.909986171700117e-06,
-      "on_hand_units": 20.0,
-      "units_received": 0.0,
+      "on_hand_units": 0,
+      "units_received": 64,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 40.5,
-      "begin_on_hand_units": 20.0,
-      "end_on_hand_units": 20.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01"
       ],
       "monthly_on_hand": [
-        20.0
+        0
       ],
       "monthly_received": [
-        0.0
+        64.0
       ],
       "performance_score": 13.12,
       "customer_equity_score": 39.05,
@@ -3313,22 +4423,28 @@
       "transactions": 29,
       "revenue_share": 0.00010905779918107763,
       "unit_share": 5.9209571322703626e-05,
-      "on_hand_units": 11.0,
-      "units_received": 38.0,
+      "on_hand_units": 0,
+      "units_received": 46,
       "sell_through_true": 0.8157894736842105,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 70.13827586206897,
-      "begin_on_hand_units": 11.0,
-      "end_on_hand_units": 11.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-02",
+        "2025-05",
+        "2025-08"
       ],
       "monthly_on_hand": [
-        11.0
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        38.0
+        35.0,
+        1.0,
+        10.0
       ],
       "performance_score": 10.98,
       "customer_equity_score": 42.01,
@@ -3343,22 +4459,25 @@
       "transactions": 90,
       "revenue_share": 0.0002534348170752153,
       "unit_share": 0.00017762871396811088,
-      "on_hand_units": 24.0,
-      "units_received": 106.0,
+      "on_hand_units": 24,
+      "units_received": 93,
       "sell_through_true": 0.8773584905660378,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 52.519444444444446,
-      "begin_on_hand_units": 24.0,
-      "end_on_hand_units": 24.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 24,
       "months": [
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        24.0
+        0,
+        24
       ],
       "monthly_received": [
-        106.0
+        25.0,
+        68.0
       ],
       "performance_score": 11.96,
       "customer_equity_score": 40.25,
@@ -3373,22 +4492,34 @@
       "transactions": 945,
       "revenue_share": 0.0008775367195898382,
       "unit_share": 0.0018125768769434109,
-      "on_hand_units": 53.0,
-      "units_received": 1017.0,
+      "on_hand_units": 48,
+      "units_received": 277,
       "sell_through_true": 0.9331366764995084,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 17.31928042328042,
-      "begin_on_hand_units": 53.0,
-      "end_on_hand_units": 53.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 48,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-04",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        53.0
+        0,
+        0,
+        0,
+        0,
+        48
       ],
       "monthly_received": [
-        1017.0
+        55.0,
+        19.0,
+        20.0,
+        20.0,
+        163.0
       ],
       "performance_score": 13.84,
       "customer_equity_score": 36.73,
@@ -3403,22 +4534,34 @@
       "transactions": 195,
       "revenue_share": 0.0003982729423744087,
       "unit_share": 0.00036862733113812257,
-      "on_hand_units": 63.0,
-      "units_received": 222.0,
+      "on_hand_units": 19,
+      "units_received": 139,
       "sell_through_true": 0.8693693693693694,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 38.09276923076923,
-      "begin_on_hand_units": 63.0,
-      "end_on_hand_units": 63.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 19,
       "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        63.0
+        0,
+        0,
+        0,
+        0,
+        19
       ],
       "monthly_received": [
-        222.0
+        35.0,
+        15.0,
+        25.0,
+        35.0,
+        29.0
       ],
       "performance_score": 12.03,
       "customer_equity_score": 38.81,
@@ -3433,22 +4576,22 @@
       "transactions": 532,
       "revenue_share": 0.0010424512468365946,
       "unit_share": 0.0010695922561520656,
-      "on_hand_units": 46.0,
-      "units_received": 657.0,
+      "on_hand_units": 300,
+      "units_received": 230,
       "sell_through_true": 0.852359208523592,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 36.546052631578945,
-      "begin_on_hand_units": 46.0,
-      "end_on_hand_units": 46.0,
+      "begin_on_hand_units": 300,
+      "end_on_hand_units": 300,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        46.0
+        300
       ],
       "monthly_received": [
-        657.0
+        230.0
       ],
       "performance_score": 12.57,
       "customer_equity_score": 38.65,
@@ -3463,22 +4606,31 @@
       "transactions": 650,
       "revenue_share": 0.0008483303910221731,
       "unit_share": 0.001275870762695678,
-      "on_hand_units": 31.0,
-      "units_received": 702.0,
+      "on_hand_units": 0,
+      "units_received": 384,
       "sell_through_true": 0.9515669515669516,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 24.341538461538462,
-      "begin_on_hand_units": 31.0,
-      "end_on_hand_units": 31.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08"
       ],
       "monthly_on_hand": [
-        31.0
+        0,
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        702.0
+        96.0,
+        96.0,
+        128.0,
+        64.0
       ],
       "performance_score": 13.84,
       "customer_equity_score": 37.43,
@@ -3493,22 +4645,25 @@
       "transactions": 211,
       "revenue_share": 0.000505651988898243,
       "unit_share": 0.00041064702691552513,
-      "on_hand_units": 29.0,
-      "units_received": 247.0,
+      "on_hand_units": 45,
+      "units_received": 104,
       "sell_through_true": 0.8704453441295547,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 44.69568720379147,
-      "begin_on_hand_units": 29.0,
-      "end_on_hand_units": 29.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 45,
       "months": [
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        29.0
+        0,
+        45
       ],
       "monthly_received": [
-        247.0
+        18.0,
+        86.0
       ],
       "performance_score": 12.14,
       "customer_equity_score": 39.47,
@@ -3523,22 +4678,22 @@
       "transactions": 8,
       "revenue_share": 1.5441736355352412e-05,
       "unit_share": 1.5279889373600936e-05,
-      "on_hand_units": 3.0,
-      "units_received": 0.0,
+      "on_hand_units": 2,
+      "units_received": 10,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 36.0,
-      "begin_on_hand_units": 3.0,
-      "end_on_hand_units": 3.0,
+      "begin_on_hand_units": 2,
+      "end_on_hand_units": 2,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        3.0
+        2
       ],
       "monthly_received": [
-        0.0
+        10.0
       ],
       "performance_score": 13.14,
       "customer_equity_score": 38.6,
@@ -3553,22 +4708,25 @@
       "transactions": 58,
       "revenue_share": 0.00015066684460193766,
       "unit_share": 0.00011841914264540725,
-      "on_hand_units": 30.0,
-      "units_received": 73.0,
+      "on_hand_units": 3,
+      "units_received": 22,
       "sell_through_true": 0.8493150684931506,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 48.449137931034485,
-      "begin_on_hand_units": 30.0,
-      "end_on_hand_units": 30.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 3,
       "months": [
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        30.0
+        0,
+        3
       ],
       "monthly_received": [
-        73.0
+        2.0,
+        20.0
       ],
       "performance_score": 11.48,
       "customer_equity_score": 39.84,
@@ -3583,22 +4741,22 @@
       "transactions": 1190,
       "revenue_share": 0.0004149162388399119,
       "unit_share": 0.0030215981236295848,
-      "on_hand_units": 62.0,
-      "units_received": 1721.0,
+      "on_hand_units": 361,
+      "units_received": 480,
       "sell_through_true": 0.9192330040674027,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 6.502941176470588,
-      "begin_on_hand_units": 62.0,
-      "end_on_hand_units": 62.0,
+      "begin_on_hand_units": 361,
+      "end_on_hand_units": 361,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        62.0
+        361
       ],
       "monthly_received": [
-        1721.0
+        480.0
       ],
       "performance_score": 13.83,
       "customer_equity_score": 35.65,
@@ -3613,22 +4771,25 @@
       "transactions": 160,
       "revenue_share": 0.00037049443824821237,
       "unit_share": 0.0003170577045022194,
-      "on_hand_units": 17.0,
-      "units_received": 189.0,
+      "on_hand_units": 0,
+      "units_received": 140,
       "sell_through_true": 0.8783068783068783,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 43.1875,
-      "begin_on_hand_units": 17.0,
-      "end_on_hand_units": 17.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        17.0
+        0,
+        0
       ],
       "monthly_received": [
-        189.0
+        100.0,
+        40.0
       ],
       "performance_score": 12.11,
       "customer_equity_score": 39.32,
@@ -3643,22 +4804,22 @@
       "transactions": 1,
       "revenue_share": 1.6085142036825428e-06,
       "unit_share": 1.909986171700117e-06,
-      "on_hand_units": 14.0,
-      "units_received": 0.0,
+      "on_hand_units": 0,
+      "units_received": 50,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 30.0,
-      "begin_on_hand_units": 14.0,
-      "end_on_hand_units": 14.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01"
       ],
       "monthly_on_hand": [
-        14.0
+        0
       ],
       "monthly_received": [
-        0.0
+        50.0
       ],
       "performance_score": 13.12,
       "customer_equity_score": 38.0,
@@ -3673,22 +4834,22 @@
       "transactions": 142,
       "revenue_share": 0.0003103360070304853,
       "unit_share": 0.0002788579810682171,
-      "on_hand_units": 16.0,
-      "units_received": 165.0,
+      "on_hand_units": 20,
+      "units_received": 44,
       "sell_through_true": 0.8848484848484849,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 40.76056338028169,
-      "begin_on_hand_units": 16.0,
-      "end_on_hand_units": 16.0,
+      "begin_on_hand_units": 20,
+      "end_on_hand_units": 20,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        16.0
+        20
       ],
       "monthly_received": [
-        165.0
+        44.0
       ],
       "performance_score": 12.14,
       "customer_equity_score": 39.08,
@@ -3703,22 +4864,22 @@
       "transactions": 159,
       "revenue_share": 0.00030696670594517156,
       "unit_share": 0.0003151477183305193,
-      "on_hand_units": 19.0,
-      "units_received": 185.0,
+      "on_hand_units": 0,
+      "units_received": 96,
       "sell_through_true": 0.8918918918918919,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 36.00729559748427,
-      "begin_on_hand_units": 19.0,
-      "end_on_hand_units": 19.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-08"
       ],
       "monthly_on_hand": [
-        19.0
+        0
       ],
       "monthly_received": [
-        185.0
+        96.0
       ],
       "performance_score": 12.25,
       "customer_equity_score": 38.6,
@@ -3733,22 +4894,22 @@
       "transactions": 75,
       "revenue_share": 0.00020374513246645542,
       "unit_share": 0.000147068935220909,
-      "on_hand_units": 13.0,
-      "units_received": 93.0,
+      "on_hand_units": 20,
+      "units_received": 38,
       "sell_through_true": 0.8279569892473119,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 50.666666666666664,
-      "begin_on_hand_units": 13.0,
-      "end_on_hand_units": 13.0,
+      "begin_on_hand_units": 20,
+      "end_on_hand_units": 20,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        13.0
+        20
       ],
       "monthly_received": [
-        93.0
+        38.0
       ],
       "performance_score": 11.25,
       "customer_equity_score": 40.07,
@@ -3763,22 +4924,22 @@
       "transactions": 1167,
       "revenue_share": 0.00047455243911284346,
       "unit_share": 0.00228434346135334,
-      "on_hand_units": 14.0,
-      "units_received": 1215.0,
+      "on_hand_units": 0,
+      "units_received": 261,
       "sell_through_true": 0.9843621399176955,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 7.58419880034276,
-      "begin_on_hand_units": 14.0,
-      "end_on_hand_units": 14.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        14.0
+        0
       ],
       "monthly_received": [
-        1215.0
+        261.0
       ],
       "performance_score": 14.43,
       "customer_equity_score": 35.76,
@@ -3793,22 +4954,25 @@
       "transactions": 1622,
       "revenue_share": 0.00020393815417089732,
       "unit_share": 0.0032106867546278966,
-      "on_hand_units": 20.0,
-      "units_received": 0.0,
+      "on_hand_units": 325,
+      "units_received": 700,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 2.3450061652281136,
-      "begin_on_hand_units": 20.0,
-      "end_on_hand_units": 20.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 325,
       "months": [
+        "2025-07",
         "2025-09"
       ],
       "monthly_on_hand": [
-        20.0
+        0,
+        325
       ],
       "monthly_received": [
-        0.0
+        600.0,
+        100.0
       ],
       "performance_score": 14.62,
       "customer_equity_score": 35.23,
@@ -3823,22 +4987,25 @@
       "transactions": 128,
       "revenue_share": 0.0001906877503323618,
       "unit_share": 0.00026548807786631624,
-      "on_hand_units": 8.0,
-      "units_received": 147.0,
+      "on_hand_units": 0,
+      "units_received": 120,
       "sell_through_true": 0.9455782312925171,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 27.784921875000002,
-      "begin_on_hand_units": 8.0,
-      "end_on_hand_units": 8.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
+        "2025-05",
         "2025-09"
       ],
       "monthly_on_hand": [
-        8.0
+        0,
+        0
       ],
       "monthly_received": [
-        147.0
+        60.0,
+        60.0
       ],
       "performance_score": 12.86,
       "customer_equity_score": 37.78,
@@ -3853,22 +5020,28 @@
       "transactions": 321,
       "revenue_share": 0.00034586862196123386,
       "unit_share": 0.000620745505802538,
-      "on_hand_units": 25.0,
-      "units_received": 351.0,
+      "on_hand_units": 1,
+      "units_received": 274,
       "sell_through_true": 0.9259259259259259,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 20.095669781931463,
-      "begin_on_hand_units": 25.0,
-      "end_on_hand_units": 25.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1,
       "months": [
+        "2025-03",
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        25.0
+        0,
+        0,
+        1
       ],
       "monthly_received": [
-        351.0
+        180.0,
+        19.0,
+        75.0
       ],
       "performance_score": 12.86,
       "customer_equity_score": 37.01,
@@ -3883,22 +5056,25 @@
       "transactions": 92,
       "revenue_share": 0.0002067085518010399,
       "unit_share": 0.0001833586724832112,
-      "on_hand_units": 12.0,
-      "units_received": 113.0,
+      "on_hand_units": 0,
+      "units_received": 35,
       "sell_through_true": 0.8495575221238938,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 41.905108695652174,
-      "begin_on_hand_units": 12.0,
-      "end_on_hand_units": 12.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-07",
+        "2025-08"
       ],
       "monthly_on_hand": [
-        12.0
+        0,
+        0
       ],
       "monthly_received": [
-        113.0
+        10.0,
+        25.0
       ],
       "performance_score": 11.55,
       "customer_equity_score": 39.19,
@@ -3913,22 +5089,28 @@
       "transactions": 722,
       "revenue_share": 0.000357501396682266,
       "unit_share": 0.0014573194490071892,
-      "on_hand_units": 28.0,
-      "units_received": 801.0,
+      "on_hand_units": 130,
+      "units_received": 240,
       "sell_through_true": 0.9525593008739076,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 9.235,
-      "begin_on_hand_units": 28.0,
-      "end_on_hand_units": 28.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 130,
       "months": [
+        "2025-05",
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        28.0
+        0,
+        0,
+        130
       ],
       "monthly_received": [
-        801.0
+        36.0,
+        60.0,
+        144.0
       ],
       "performance_score": 13.57,
       "customer_equity_score": 35.92,
@@ -3943,22 +5125,22 @@
       "transactions": 316,
       "revenue_share": 0.00039169197459574216,
       "unit_share": 0.0006398453675195391,
-      "on_hand_units": 25.0,
-      "units_received": 370.0,
+      "on_hand_units": 72,
+      "units_received": 192,
       "sell_through_true": 0.9054054054054054,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 23.118196202531646,
-      "begin_on_hand_units": 25.0,
-      "end_on_hand_units": 25.0,
+      "begin_on_hand_units": 72,
+      "end_on_hand_units": 72,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        25.0
+        72
       ],
       "monthly_received": [
-        370.0
+        192.0
       ],
       "performance_score": 12.62,
       "customer_equity_score": 37.31,
@@ -3973,22 +5155,31 @@
       "transactions": 133,
       "revenue_share": 0.00016074686694501493,
       "unit_share": 0.00025402816083611553,
-      "on_hand_units": 21.0,
-      "units_received": 142.0,
+      "on_hand_units": 2,
+      "units_received": 100,
       "sell_through_true": 0.9366197183098591,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 22.54172932330827,
-      "begin_on_hand_units": 21.0,
-      "end_on_hand_units": 21.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 2,
       "months": [
+        "2025-01",
+        "2025-04",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        21.0
+        0,
+        0,
+        0,
+        2
       ],
       "monthly_received": [
-        142.0
+        10.0,
+        10.0,
+        20.0,
+        60.0
       ],
       "performance_score": 12.71,
       "customer_equity_score": 37.25,
@@ -4003,22 +5194,22 @@
       "transactions": 514,
       "revenue_share": 0.0006344950489560171,
       "unit_share": 0.0010562223529501646,
-      "on_hand_units": 35.0,
-      "units_received": 651.0,
+      "on_hand_units": 416,
+      "units_received": 600,
       "sell_through_true": 0.8494623655913979,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 23.022976653696496,
-      "begin_on_hand_units": 35.0,
-      "end_on_hand_units": 35.0,
+      "begin_on_hand_units": 416,
+      "end_on_hand_units": 416,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        35.0
+        416
       ],
       "monthly_received": [
-        651.0
+        600.0
       ],
       "performance_score": 12.23,
       "customer_equity_score": 37.3,
@@ -4033,22 +5224,22 @@
       "transactions": 389,
       "revenue_share": 0.0005174230958407918,
       "unit_share": 0.0007792743580536477,
-      "on_hand_units": 32.0,
-      "units_received": 477.0,
+      "on_hand_units": 269,
+      "units_received": 360,
       "sell_through_true": 0.8553459119496856,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 24.808046272493574,
-      "begin_on_hand_units": 32.0,
-      "end_on_hand_units": 32.0,
+      "begin_on_hand_units": 269,
+      "end_on_hand_units": 269,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        32.0
+        269
       ],
       "monthly_received": [
-        477.0
+        360.0
       ],
       "performance_score": 12.11,
       "customer_equity_score": 37.48,
@@ -4063,22 +5254,25 @@
       "transactions": 162,
       "revenue_share": 0.00017269544662137007,
       "unit_share": 0.00031323773215881915,
-      "on_hand_units": 23.0,
-      "units_received": 176.0,
+      "on_hand_units": 4,
+      "units_received": 100,
       "sell_through_true": 0.9318181818181818,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 19.8820987654321,
-      "begin_on_hand_units": 23.0,
-      "end_on_hand_units": 23.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 4,
       "months": [
+        "2025-02",
         "2025-09"
       ],
       "monthly_on_hand": [
-        23.0
+        0,
+        4
       ],
       "monthly_received": [
-        176.0
+        25.0,
+        75.0
       ],
       "performance_score": 12.68,
       "customer_equity_score": 36.99,
@@ -4093,22 +5287,25 @@
       "transactions": 783,
       "revenue_share": 0.0001942876051202033,
       "unit_share": 0.0017094376236716047,
-      "on_hand_units": 10.0,
-      "units_received": 910.0,
+      "on_hand_units": 0,
+      "units_received": 676,
       "sell_through_true": 0.9835164835164835,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 4.627854406130268,
-      "begin_on_hand_units": 10.0,
-      "end_on_hand_units": 10.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-06",
+        "2025-08"
       ],
       "monthly_on_hand": [
-        10.0
+        0,
+        0
       ],
       "monthly_received": [
-        910.0
+        250.0,
+        426.0
       ],
       "performance_score": 13.97,
       "customer_equity_score": 35.46,
@@ -4123,22 +5320,22 @@
       "transactions": 197,
       "revenue_share": 0.00012026324529533145,
       "unit_share": 0.0004297468886325263,
-      "on_hand_units": 7.0,
-      "units_received": 227.0,
+      "on_hand_units": 0,
+      "units_received": 40,
       "sell_through_true": 0.9911894273127754,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 11.385786802030458,
-      "begin_on_hand_units": 7.0,
-      "end_on_hand_units": 7.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-05"
       ],
       "monthly_on_hand": [
-        7.0
+        0
       ],
       "monthly_received": [
-        227.0
+        40.0
       ],
       "performance_score": 13.48,
       "customer_equity_score": 36.14,
@@ -4153,22 +5350,22 @@
       "transactions": 115,
       "revenue_share": 0.00017790167092728923,
       "unit_share": 0.00022919834060401402,
-      "on_hand_units": 20.0,
-      "units_received": 139.0,
+      "on_hand_units": 0,
+      "units_received": 60,
       "sell_through_true": 0.8633093525179856,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 28.85217391304348,
-      "begin_on_hand_units": 20.0,
-      "end_on_hand_units": 20.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        20.0
+        0
       ],
       "monthly_received": [
-        139.0
+        60.0
       ],
       "performance_score": 11.74,
       "customer_equity_score": 37.89,
@@ -4183,22 +5380,25 @@
       "transactions": 31,
       "revenue_share": 1.8436789802609308e-05,
       "unit_share": 5.9209571322703626e-05,
-      "on_hand_units": 5.0,
-      "units_received": 31.0,
+      "on_hand_units": 0,
+      "units_received": 30,
       "sell_through_true": 1.0,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 11.092258064516129,
-      "begin_on_hand_units": 5.0,
-      "end_on_hand_units": 5.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-01",
+        "2025-02"
       ],
       "monthly_on_hand": [
-        5.0
+        0,
+        0
       ],
       "monthly_received": [
-        31.0
+        30.0,
+        0.0
       ],
       "performance_score": 13.37,
       "customer_equity_score": 36.11,
@@ -4213,22 +5413,22 @@
       "transactions": 289,
       "revenue_share": 3.312466916783583e-05,
       "unit_share": 0.0005978256717421366,
-      "on_hand_units": 15.0,
-      "units_received": 317.0,
+      "on_hand_units": 103,
+      "units_received": 225,
       "sell_through_true": 0.9873817034700315,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 2.137716262975778,
-      "begin_on_hand_units": 15.0,
-      "end_on_hand_units": 15.0,
+      "begin_on_hand_units": 103,
+      "end_on_hand_units": 103,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        15.0
+        103
       ],
       "monthly_received": [
-        317.0
+        225.0
       ],
       "performance_score": 13.44,
       "customer_equity_score": 35.21,
@@ -4243,22 +5443,22 @@
       "transactions": 429,
       "revenue_share": 0.00014358938210573446,
       "unit_share": 0.0012090212466861739,
-      "on_hand_units": 26.0,
-      "units_received": 693.0,
+      "on_hand_units": 121,
+      "units_received": 192,
       "sell_through_true": 0.9134199134199135,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 6.242540792540793,
-      "begin_on_hand_units": 26.0,
-      "end_on_hand_units": 26.0,
+      "begin_on_hand_units": 121,
+      "end_on_hand_units": 121,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        26.0
+        121
       ],
       "monthly_received": [
-        693.0
+        192.0
       ],
       "performance_score": 12.79,
       "customer_equity_score": 35.62,
@@ -4273,22 +5473,22 @@
       "transactions": 42,
       "revenue_share": 3.976247111503246e-05,
       "unit_share": 8.021941921140491e-05,
-      "on_hand_units": 2.0,
-      "units_received": 45.0,
+      "on_hand_units": 3,
+      "units_received": 20,
       "sell_through_true": 0.9333333333333333,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 17.65714285714286,
-      "begin_on_hand_units": 2.0,
-      "end_on_hand_units": 2.0,
+      "begin_on_hand_units": 3,
+      "end_on_hand_units": 3,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        2.0
+        3
       ],
       "monthly_received": [
-        45.0
+        20.0
       ],
       "performance_score": 12.51,
       "customer_equity_score": 36.77,
@@ -4303,22 +5503,28 @@
       "transactions": 42,
       "revenue_share": 0.00011010815895608233,
       "unit_share": 8.021941921140491e-05,
-      "on_hand_units": 17.0,
-      "units_received": 58.0,
+      "on_hand_units": 24,
+      "units_received": 32,
       "sell_through_true": 0.7241379310344828,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 48.89523809523809,
-      "begin_on_hand_units": 17.0,
-      "end_on_hand_units": 17.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 24,
       "months": [
+        "2025-05",
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        17.0
+        0,
+        0,
+        24
       ],
       "monthly_received": [
-        58.0
+        4.0,
+        5.0,
+        23.0
       ],
       "performance_score": 9.77,
       "customer_equity_score": 39.89,
@@ -4333,22 +5539,25 @@
       "transactions": 16,
       "revenue_share": 3.808961634320261e-05,
       "unit_share": 3.2469764918901985e-05,
-      "on_hand_units": 5.0,
-      "units_received": 22.0,
+      "on_hand_units": 2,
+      "units_received": 18,
       "sell_through_true": 0.7727272727272727,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 44.4,
-      "begin_on_hand_units": 5.0,
-      "end_on_hand_units": 5.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 2,
       "months": [
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        5.0
+        0,
+        2
       ],
       "monthly_received": [
-        22.0
+        6.0,
+        12.0
       ],
       "performance_score": 10.34,
       "customer_equity_score": 39.44,
@@ -4363,22 +5572,22 @@
       "transactions": 388,
       "revenue_share": 0.0003219655647231101,
       "unit_share": 0.0007601744963366465,
-      "on_hand_units": 18.0,
-      "units_received": 474.0,
+      "on_hand_units": 78,
+      "units_received": 300,
       "sell_through_true": 0.8396624472573839,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 15.476546391752578,
-      "begin_on_hand_units": 18.0,
-      "end_on_hand_units": 18.0,
+      "begin_on_hand_units": 78,
+      "end_on_hand_units": 78,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        18.0
+        78
       ],
       "monthly_received": [
-        474.0
+        300.0
       ],
       "performance_score": 11.75,
       "customer_equity_score": 36.55,
@@ -4393,22 +5602,34 @@
       "transactions": 34,
       "revenue_share": 0.0001227585869966443,
       "unit_share": 6.493952983780397e-05,
-      "on_hand_units": 26.0,
-      "units_received": 61.0,
+      "on_hand_units": 10,
+      "units_received": 22,
       "sell_through_true": 0.5573770491803278,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 67.33941176470589,
-      "begin_on_hand_units": 26.0,
-      "end_on_hand_units": 26.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 10,
       "months": [
+        "2025-02",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        26.0
+        0,
+        0,
+        0,
+        3,
+        10
       ],
       "monthly_received": [
-        61.0
+        3.0,
+        2.0,
+        3.0,
+        3.0,
+        11.0
       ],
       "performance_score": 7.55,
       "customer_equity_score": 41.73,
@@ -4423,22 +5644,34 @@
       "transactions": 114,
       "revenue_share": 0.00014484134232760072,
       "unit_share": 0.00021773842357381332,
-      "on_hand_units": 21.0,
-      "units_received": 142.0,
+      "on_hand_units": 1,
+      "units_received": 70,
       "sell_through_true": 0.8028169014084507,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 23.696491228070176,
-      "begin_on_hand_units": 21.0,
-      "end_on_hand_units": 21.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 1,
       "months": [
+        "2025-04",
+        "2025-06",
+        "2025-07",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        21.0
+        0,
+        0,
+        0,
+        0,
+        1
       ],
       "monthly_received": [
-        142.0
+        5.0,
+        9.0,
+        19.0,
+        21.0,
+        16.0
       ],
       "performance_score": 10.9,
       "customer_equity_score": 37.37,
@@ -4453,22 +5686,22 @@
       "transactions": 1,
       "revenue_share": 5.361714012275143e-10,
       "unit_share": 1.909986171700117e-06,
-      "on_hand_units": 1.0,
-      "units_received": 0.0,
+      "on_hand_units": 0,
+      "units_received": 35,
       "sell_through_true": null,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 0.01,
-      "begin_on_hand_units": 1.0,
-      "end_on_hand_units": 1.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-02"
       ],
       "monthly_on_hand": [
-        1.0
+        0
       ],
       "monthly_received": [
-        0.0
+        35.0
       ],
       "performance_score": 13.12,
       "customer_equity_score": 35.0,
@@ -4513,22 +5746,22 @@
       "transactions": 3,
       "revenue_share": 1.0884279444918539e-05,
       "unit_share": 5.72995851510035e-06,
-      "on_hand_units": 2.0,
-      "units_received": 5.0,
+      "on_hand_units": 0,
+      "units_received": 3,
       "sell_through_true": 0.6,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 67.66666666666667,
-      "begin_on_hand_units": 2.0,
-      "end_on_hand_units": 2.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-06"
       ],
       "monthly_on_hand": [
-        2.0
+        0
       ],
       "monthly_received": [
-        5.0
+        3.0
       ],
       "performance_score": 8.01,
       "customer_equity_score": 41.77,
@@ -4543,22 +5776,25 @@
       "transactions": 11,
       "revenue_share": 3.263782553552125e-05,
       "unit_share": 2.1009847888701285e-05,
-      "on_hand_units": 9.0,
-      "units_received": 17.0,
+      "on_hand_units": 6,
+      "units_received": 17,
       "sell_through_true": 0.6470588235294118,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 55.33818181818182,
-      "begin_on_hand_units": 9.0,
-      "end_on_hand_units": 9.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 6,
       "months": [
+        "2025-02",
         "2025-09"
       ],
       "monthly_on_hand": [
-        9.0
+        0,
+        6
       ],
       "monthly_received": [
-        17.0
+        1.0,
+        16.0
       ],
       "performance_score": 8.66,
       "customer_equity_score": 40.53,
@@ -4573,22 +5809,22 @@
       "transactions": 4,
       "revenue_share": 1.9302170444190513e-05,
       "unit_share": 7.639944686800468e-06,
-      "on_hand_units": 3.0,
-      "units_received": 9.0,
+      "on_hand_units": 8,
+      "units_received": 48,
       "sell_through_true": 0.4444444444444444,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 90.0,
-      "begin_on_hand_units": 3.0,
-      "end_on_hand_units": 3.0,
+      "begin_on_hand_units": 8,
+      "end_on_hand_units": 8,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        3.0
+        8
       ],
       "monthly_received": [
-        9.0
+        48.0
       ],
       "performance_score": 5.94,
       "customer_equity_score": 44.0,
@@ -4603,22 +5839,28 @@
       "transactions": 56,
       "revenue_share": 3.270645547487837e-08,
       "unit_share": 0.00011650915647370713,
-      "on_hand_units": 3.0,
-      "units_received": 65.0,
+      "on_hand_units": 0,
+      "units_received": 65,
       "sell_through_true": 0.9384615384615385,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 0.010892857142857143,
-      "begin_on_hand_units": 3.0,
-      "end_on_hand_units": 3.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-03",
+        "2025-05",
+        "2025-06"
       ],
       "monthly_on_hand": [
-        3.0
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        65.0
+        25.0,
+        20.0,
+        20.0
       ],
       "performance_score": 12.56,
       "customer_equity_score": 35.0,
@@ -4633,22 +5875,22 @@
       "transactions": 66,
       "revenue_share": 1.1876196537189441e-05,
       "unit_share": 0.00022155839591721355,
-      "on_hand_units": 1.0,
-      "units_received": 127.0,
+      "on_hand_units": 0,
+      "units_received": 125,
       "sell_through_true": 0.9133858267716536,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 3.356060606060606,
-      "begin_on_hand_units": 1.0,
-      "end_on_hand_units": 1.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        1.0
+        0
       ],
       "monthly_received": [
-        127.0
+        125.0
       ],
       "performance_score": 12.28,
       "customer_equity_score": 35.34,
@@ -4693,22 +5935,28 @@
       "transactions": 52,
       "revenue_share": 3.059394015404197e-05,
       "unit_share": 0.0001012292671001062,
-      "on_hand_units": 6.0,
-      "units_received": 62.0,
+      "on_hand_units": 0,
+      "units_received": 55,
       "sell_through_true": 0.8548387096774194,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 10.973076923076924,
-      "begin_on_hand_units": 6.0,
-      "end_on_hand_units": 6.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-03",
+        "2025-04",
+        "2025-07"
       ],
       "monthly_on_hand": [
-        6.0
+        0,
+        0,
+        0
       ],
       "monthly_received": [
-        62.0
+        10.0,
+        40.0,
+        5.0
       ],
       "performance_score": 11.46,
       "customer_equity_score": 36.1,
@@ -4723,22 +5971,25 @@
       "transactions": 25,
       "revenue_share": 3.990723739336389e-05,
       "unit_share": 4.774965429250292e-05,
-      "on_hand_units": 10.0,
-      "units_received": 35.0,
+      "on_hand_units": 2,
+      "units_received": 8,
       "sell_through_true": 0.7142857142857143,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 29.772,
-      "begin_on_hand_units": 10.0,
-      "end_on_hand_units": 10.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 2,
       "months": [
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        10.0
+        0,
+        2
       ],
       "monthly_received": [
-        35.0
+        6.0,
+        2.0
       ],
       "performance_score": 9.57,
       "customer_equity_score": 37.98,
@@ -4753,22 +6004,22 @@
       "transactions": 6,
       "revenue_share": 2.6974783195756244e-05,
       "unit_share": 7.639944686800468e-06,
-      "on_hand_units": 5.0,
-      "units_received": 10.0,
+      "on_hand_units": 6,
+      "units_received": 8,
       "sell_through_true": 0.4,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 83.85000000000001,
-      "begin_on_hand_units": 5.0,
-      "end_on_hand_units": 5.0,
+      "begin_on_hand_units": 6,
+      "end_on_hand_units": 6,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        5.0
+        6
       ],
       "monthly_received": [
-        10.0
+        8.0
       ],
       "performance_score": 5.36,
       "customer_equity_score": 43.38,
@@ -4783,22 +6034,31 @@
       "transactions": 18,
       "revenue_share": 4.803291497896687e-05,
       "unit_share": 3.4379751090602105e-05,
-      "on_hand_units": 12.0,
-      "units_received": 33.0,
+      "on_hand_units": 4,
+      "units_received": 24,
       "sell_through_true": 0.5454545454545454,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 49.769444444444446,
-      "begin_on_hand_units": 12.0,
-      "end_on_hand_units": 12.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 4,
       "months": [
+        "2025-04",
+        "2025-05",
+        "2025-08",
         "2025-09"
       ],
       "monthly_on_hand": [
-        12.0
+        0,
+        0,
+        0,
+        4
       ],
       "monthly_received": [
-        33.0
+        4.0,
+        4.0,
+        5.0,
+        11.0
       ],
       "performance_score": 7.32,
       "customer_equity_score": 39.98,
@@ -4843,22 +6103,28 @@
       "transactions": 31,
       "revenue_share": 4.770853128122422e-05,
       "unit_share": 5.9209571322703626e-05,
-      "on_hand_units": 18.0,
-      "units_received": 49.0,
+      "on_hand_units": 3,
+      "units_received": 19,
       "sell_through_true": 0.6326530612244898,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 28.703225806451613,
-      "begin_on_hand_units": 18.0,
-      "end_on_hand_units": 18.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 3,
       "months": [
+        "2025-03",
+        "2025-04",
         "2025-09"
       ],
       "monthly_on_hand": [
-        18.0
+        0,
+        0,
+        3
       ],
       "monthly_received": [
-        49.0
+        1.0,
+        4.0,
+        14.0
       ],
       "performance_score": 8.49,
       "customer_equity_score": 37.87,
@@ -4873,22 +6139,25 @@
       "transactions": 18,
       "revenue_share": 3.606288844656261e-05,
       "unit_share": 3.4379751090602105e-05,
-      "on_hand_units": 10.0,
-      "units_received": 31.0,
+      "on_hand_units": 12,
+      "units_received": 32,
       "sell_through_true": 0.5806451612903226,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 37.36666666666667,
-      "begin_on_hand_units": 10.0,
-      "end_on_hand_units": 10.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 12,
       "months": [
+        "2025-06",
         "2025-09"
       ],
       "monthly_on_hand": [
-        10.0
+        0,
+        12
       ],
       "monthly_received": [
-        31.0
+        5.0,
+        27.0
       ],
       "performance_score": 7.78,
       "customer_equity_score": 38.74,
@@ -4903,22 +6172,22 @@
       "transactions": 13,
       "revenue_share": 2.1688133179652954e-05,
       "unit_share": 3.055977874720187e-05,
-      "on_hand_units": 7.0,
-      "units_received": 26.0,
+      "on_hand_units": 31,
+      "units_received": 50,
       "sell_through_true": 0.6153846153846154,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 31.115384615384617,
-      "begin_on_hand_units": 7.0,
-      "end_on_hand_units": 7.0,
+      "begin_on_hand_units": 31,
+      "end_on_hand_units": 31,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        7.0
+        31
       ],
       "monthly_received": [
-        26.0
+        50.0
       ],
       "performance_score": 8.23,
       "customer_equity_score": 38.11,
@@ -4933,19 +6202,19 @@
       "transactions": 3,
       "revenue_share": 5.4689482925206454e-06,
       "unit_share": 5.72995851510035e-06,
-      "on_hand_units": 2.0,
-      "units_received": 5.0,
+      "on_hand_units": 2,
+      "units_received": 5,
       "sell_through_true": 0.6,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 34.0,
-      "begin_on_hand_units": 2.0,
-      "end_on_hand_units": 2.0,
+      "begin_on_hand_units": 2,
+      "end_on_hand_units": 2,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        2.0
+        2
       ],
       "monthly_received": [
         5.0
@@ -4963,22 +6232,22 @@
       "transactions": 12,
       "revenue_share": 1.8658764762717495e-05,
       "unit_share": 2.29198340604014e-05,
-      "on_hand_units": 7.0,
-      "units_received": 20.0,
+      "on_hand_units": 37,
+      "units_received": 50,
       "sell_through_true": 0.6,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 29.0,
-      "begin_on_hand_units": 7.0,
-      "end_on_hand_units": 7.0,
+      "begin_on_hand_units": 37,
+      "end_on_hand_units": 37,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        7.0
+        37
       ],
       "monthly_received": [
-        20.0
+        50.0
       ],
       "performance_score": 8.02,
       "customer_equity_score": 37.9,
@@ -4993,22 +6262,22 @@
       "transactions": 10,
       "revenue_share": 5.361714012275143e-09,
       "unit_share": 1.909986171700117e-05,
-      "on_hand_units": 17.0,
-      "units_received": 14.0,
+      "on_hand_units": 0,
+      "units_received": 13,
       "sell_through_true": 0.7142857142857143,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 0.01,
-      "begin_on_hand_units": 17.0,
-      "end_on_hand_units": 17.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2025-03"
       ],
       "monthly_on_hand": [
-        17.0
+        0
       ],
       "monthly_received": [
-        14.0
+        13.0
       ],
       "performance_score": 9.53,
       "customer_equity_score": 35.0,
@@ -5023,22 +6292,22 @@
       "transactions": 2,
       "revenue_share": 4.50383977031112e-06,
       "unit_share": 3.819972343400234e-06,
-      "on_hand_units": 2.0,
-      "units_received": 4.0,
+      "on_hand_units": 1,
+      "units_received": 3,
       "sell_through_true": 0.5,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 42.0,
-      "begin_on_hand_units": 2.0,
-      "end_on_hand_units": 2.0,
+      "begin_on_hand_units": 1,
+      "end_on_hand_units": 1,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        2.0
+        1
       ],
       "monthly_received": [
-        4.0
+        3.0
       ],
       "performance_score": 6.67,
       "customer_equity_score": 39.2,
@@ -5083,22 +6352,22 @@
       "transactions": 66,
       "revenue_share": 1.0777045164673037e-05,
       "unit_share": 0.00012796907350390784,
-      "on_hand_units": 2.0,
-      "units_received": 101.0,
+      "on_hand_units": 0,
+      "units_received": 500,
       "sell_through_true": 0.6633663366336634,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 3.0454545454545454,
-      "begin_on_hand_units": 2.0,
-      "end_on_hand_units": 2.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 0,
       "months": [
-        "2025-09"
+        "2024-12"
       ],
       "monthly_on_hand": [
-        2.0
+        0
       ],
       "monthly_received": [
-        101.0
+        500.0
       ],
       "performance_score": 8.91,
       "customer_equity_score": 35.3,
@@ -5143,22 +6412,22 @@
       "transactions": 4,
       "revenue_share": 5.093628311661386e-06,
       "unit_share": 7.639944686800468e-06,
-      "on_hand_units": 5.0,
-      "units_received": 9.0,
+      "on_hand_units": 6,
+      "units_received": 0,
       "sell_through_true": 0.4444444444444444,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 23.75,
-      "begin_on_hand_units": 5.0,
-      "end_on_hand_units": 5.0,
+      "begin_on_hand_units": 6,
+      "end_on_hand_units": 6,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        5.0
+        6
       ],
       "monthly_received": [
-        9.0
+        0.0
       ],
       "performance_score": 5.93,
       "customer_equity_score": 37.38,
@@ -5203,22 +6472,22 @@
       "transactions": 16,
       "revenue_share": 5.115075167710487e-06,
       "unit_share": 3.055977874720187e-05,
-      "on_hand_units": 20.0,
-      "units_received": 47.0,
+      "on_hand_units": 3,
+      "units_received": 50,
       "sell_through_true": 0.3404255319148936,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 5.9625,
-      "begin_on_hand_units": 20.0,
-      "end_on_hand_units": 20.0,
+      "begin_on_hand_units": 3,
+      "end_on_hand_units": 3,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        20.0
+        3
       ],
       "monthly_received": [
-        47.0
+        50.0
       ],
       "performance_score": 4.56,
       "customer_equity_score": 35.6,
@@ -5233,22 +6502,25 @@
       "transactions": 4,
       "revenue_share": 2.144685604910057e-08,
       "unit_share": 7.639944686800468e-06,
-      "on_hand_units": 8.0,
-      "units_received": 11.0,
+      "on_hand_units": 5,
+      "units_received": 8,
       "sell_through_true": 0.36363636363636365,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 0.1,
-      "begin_on_hand_units": 8.0,
-      "end_on_hand_units": 8.0,
+      "begin_on_hand_units": 0,
+      "end_on_hand_units": 5,
       "months": [
+        "2025-03",
         "2025-09"
       ],
       "monthly_on_hand": [
-        8.0
+        0,
+        5
       ],
       "monthly_received": [
-        11.0
+        4.0,
+        4.0
       ],
       "performance_score": 4.85,
       "customer_equity_score": 35.01,
@@ -5263,22 +6535,22 @@
       "transactions": 3,
       "revenue_share": 4.289371209820114e-06,
       "unit_share": 1.909986171700117e-06,
-      "on_hand_units": 3.0,
-      "units_received": 5.0,
+      "on_hand_units": 1,
+      "units_received": 3,
       "sell_through_true": 0.2,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": 0.0,
       "avg_spend_per_txn": 26.666666666666668,
-      "begin_on_hand_units": 3.0,
-      "end_on_hand_units": 3.0,
+      "begin_on_hand_units": 1,
+      "end_on_hand_units": 1,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        3.0
+        1
       ],
       "monthly_received": [
-        5.0
+        3.0
       ],
       "performance_score": 2.67,
       "customer_equity_score": 37.67,
@@ -5293,22 +6565,22 @@
       "transactions": 2,
       "revenue_share": 0.0,
       "unit_share": 0.0,
-      "on_hand_units": 4.0,
-      "units_received": 5.0,
+      "on_hand_units": 4,
+      "units_received": 7,
       "sell_through_true": 0.0,
       "loyalty_redemptions": 0,
       "redeems_per_1k_units": null,
       "avg_spend_per_txn": 0.0,
-      "begin_on_hand_units": 4.0,
-      "end_on_hand_units": 4.0,
+      "begin_on_hand_units": 4,
+      "end_on_hand_units": 4,
       "months": [
         "2025-09"
       ],
       "monthly_on_hand": [
-        4.0
+        4
       ],
       "monthly_received": [
-        5.0
+        7.0
       ],
       "performance_score": 0.0,
       "customer_equity_score": 35.0,

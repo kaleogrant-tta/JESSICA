@@ -78,26 +78,81 @@ function sparkline(on, rec, months){
     }
   }
 
-  loadData().then(j => {
-    const rows = j.brands || [];
-    const tb = document.querySelector('#tbl tbody');
+  // Store loaded rows for sorting
+  let rows = [];
+  // Keeps track of current sort state {key: '', asc: boolean}
+  let sortState = { key: null, asc: false };
+  const tb = document.querySelector('#tbl tbody');
+
+  // Render the table body based on the current rows array
+  function renderTable() {
     tb.innerHTML = rows.map(r=>`<tr>
       <td>${r.brand||"—"}</td>
-      <td class="score">${(r.BSI??'—')}</td>
-      <td class="score">${(r.performance_score??'—')}</td>
-      <td class="score">${(r.customer_equity_score??'—')}</td>
-      <td class="score">${(r.presence_score??'—')}</td>
+      <td class="score">${(r.BSI ?? '—')}</td>
+      <td class="score">${(r.performance_score ?? '—')}</td>
+      <td class="score">${(r.customer_equity_score ?? '—')}</td>
+      <td class="score">${(r.presence_score ?? '—')}</td>
       <td>$${(r.revenue||0).toLocaleString()}</td>
       <td>${(r.units_sold||0).toLocaleString()}</td>
       <td>${(r.begin_on_hand_units||0).toLocaleString()}</td>
       <td>${(r.end_on_hand_units||0).toLocaleString()}</td>
       <td>${sparkline(r.monthly_on_hand||[], r.monthly_received||[], r.months||[])}</td>
       <td>${(r.units_received||0).toLocaleString()}</td>
-      <td>${(r.sell_through_true!=null? r.sell_through_true.toFixed(2)+'x' : '—')}</td>
+      <td>${(r.sell_through_true!=null ? r.sell_through_true.toFixed(2)+'x' : '—')}</td>
       <td>${r.data_flags||""}</td>
     </tr>`).join('');
+  }
+
+  // Set up click handlers on each header cell to sort the table
+  function setupSorting() {
+    const ths = document.querySelectorAll('#tbl th');
+    // Define which data key corresponds to each column index
+    const colKeys = [
+      'brand',              // 0 Brand
+      'BSI',                // 1 BSI
+      'performance_score',  // 2 Perf
+      'customer_equity_score', // 3 Cust
+      'presence_score',     // 4 Presence
+      'revenue',            // 5 Revenue
+      'units_sold',         // 6 Units
+      'begin_on_hand_units',// 7 Begin On Hand
+      'end_on_hand_units',  // 8 End On Hand
+      null,                 // 9 Trend (not sortable)
+      'units_received',     // 10 Units Received
+      'sell_through_true',  // 11 Sell-through
+      'data_flags'          // 12 Flags
+    ];
+    ths.forEach((th, idx) => {
+      const key = colKeys[idx];
+      if (!key) return; // skip unsortable columns
+      th.style.cursor = 'pointer';
+      th.addEventListener('click', () => {
+        // Toggle sort direction if same column, otherwise default to descending
+        const asc = (sortState.key === key) ? !sortState.asc : false;
+        sortState = { key, asc };
+        rows.sort((a, b) => {
+          let valA = a[key];
+          let valB = b[key];
+          // Convert formatted values to compare if necessary
+          // Strings: use localeCompare; undefined values go to bottom
+          if (valA == null) return sortState.asc ? 1 : -1;
+          if (valB == null) return sortState.asc ? -1 : 1;
+          if (typeof valA === 'string') {
+            return sortState.asc ? valA.localeCompare(valB) : valB.localeCompare(valA);
+          }
+          // Numbers: simple subtraction
+          return sortState.asc ? valA - valB : valB - valA;
+        });
+        renderTable();
+      });
+    });
+  }
+
+  loadData().then(j => {
+    rows = j.brands || [];
+    renderTable();
+    setupSorting();
   }).catch(err => {
-    const tb = document.querySelector('#tbl tbody');
     tb.innerHTML = `<tr><td colspan="13" style="color:#ff6b6b">Failed to load data: ${String(err)}</td></tr>`;
     console.error('Data load error:', err);
   });
